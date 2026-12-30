@@ -8,6 +8,8 @@ import SmoothScroll from '@/components/SmoothScroll';
 import JsonLd from '@/components/JsonLd';
 import ClosingCta from '@/components/ClosingCta';
 import TrackingInteractions from '@/components/TrackingInteractions';
+import AttributionCapture from '@/components/AttributionCapture';
+import ConversionTracking from '@/components/ConversionTracking';
 import { SITE } from '@/lib/site';
 import { siteGraph } from '@/lib/schema';
 import './globals.css';
@@ -62,6 +64,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {trackingEnabled && <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T62VH3T6" height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} title="Google Tag Manager" /></noscript>}
         {trackingEnabled && <TrackingInteractions />}
+        <AttributionCapture />
+        <ConversionTracking />
         <JsonLd data={siteGraph} />
         <a className="skip" href="#main">Skip to content</a>
         <SmoothScroll />

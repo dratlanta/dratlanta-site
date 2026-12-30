@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Script from 'next/script';
+import { captureAttribution, withAttributionParams } from '@/lib/attribution';
 
 /**
  * GoHighLevel (LeadConnector) embed. Works for a form (/widget/form/ID) or a booking
@@ -15,9 +16,23 @@ export default function GhlBooking({ minHeight = 640 }: { prefill?: Record<strin
   const frame = useRef<HTMLIFrameElement>(null);
   const [height, setHeight] = useState(minHeight);
   const [loaded, setLoaded] = useState(false);
+  const [src, setSrc] = useState<string | null>(null);
+  const [embedReady, setEmbedReady] = useState(false);
 
-  const src = EMBED_URL;
   const id = EMBED_URL.split('/').filter(Boolean).pop() ?? 'ghl';
+
+  // Ads land on /consultation/ itself. Capture that URL, then put the stored
+  // values on the iframe src before the form asks the parent for query params.
+  useEffect(() => {
+    const fallback = window.setTimeout(() => setEmbedReady(true), 2500);
+    return () => window.clearTimeout(fallback);
+  }, []);
+
+  useEffect(() => {
+    if (!embedReady) return;
+    captureAttribution();
+    setSrc(withAttributionParams(EMBED_URL));
+  }, [embedReady]);
 
   // GHL's embed script posts {formId, height}; mirror it so the frame never scrolls internally.
   useEffect(() => {
@@ -37,25 +52,32 @@ export default function GhlBooking({ minHeight = 640 }: { prefill?: Record<strin
 
   return (
     <div className={`ghl ${loaded ? 'is-loaded' : ''}`}>
-      <iframe
-        ref={frame}
-        src={src}
-        id={`inline-${id}`}
-        title="Photo estimate intake"
-        style={{ width: '100%', height, border: 'none', display: 'block', borderRadius: 6 }}
-        scrolling="no"
-        data-layout='{"id":"INLINE"}'
-        data-trigger-type="alwaysShow"
-        data-activation-type="alwaysActivated"
-        data-deactivation-type="neverDeactivate"
-        data-form-id={id}
-        data-form-name="Photo estimate intake"
-        onLoad={() => setLoaded(true)}
-      />
+      {src && (
+        <iframe
+          ref={frame}
+          src={src}
+          id={`inline-${id}`}
+          title="Photo estimate intake"
+          style={{ width: '100%', height, border: 'none', display: 'block', borderRadius: 6 }}
+          scrolling="no"
+          data-layout='{"id":"INLINE"}'
+          data-trigger-type="alwaysShow"
+          data-activation-type="alwaysActivated"
+          data-deactivation-type="neverDeactivate"
+          data-form-id={id}
+          data-form-name="Photo estimate intake"
+          onLoad={() => setLoaded(true)}
+        />
+      )}
       <noscript>
         <p className="small"><a className="link" href={EMBED_URL}>Open the photo estimate form</a></p>
       </noscript>
-      <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="lazyOnload" />
+      <Script
+        src="https://link.msgsndr.com/js/form_embed.js"
+        strategy="afterInteractive"
+        onLoad={() => setEmbedReady(true)}
+        onError={() => setEmbedReady(true)}
+      />
     </div>
   );
 }
