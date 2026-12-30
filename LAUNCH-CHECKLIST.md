@@ -54,7 +54,7 @@
 - [x] 301 map written for all 16 changed old URLs in `web/vercel.json` and `web/public/_redirects` (2026-10-08). Verified on the Vercel deployment 2026-10-10: all 16 old URLs land on their new page (two hops: Vercel adds the trailing slash, then redirects, so the rules need the slashed source) and unknown URLs return 404. Re-test on www.dratlanta.org after the domain moves.
 
 ## Positioning and claims (Brady, 2026-10-07)
-- [ ] Lead with **metro Atlanta** up front; keep the Lawrenceville/Buford street address to the footer, about/contact, and schema (NAP consistency for GBP). Hero + header done; page copy and metadata with the other session.
+- [ ] Lead with **metro Atlanta** up front; keep the public location to Lawrenceville, Georgia only. Hero + header done; page copy and metadata with the other session.
 - [ ] No superlatives anywhere ("best smiles in Atlanta", "#1", "top", "premier") unless backed by a verifiable award — Georgia Board of Dentistry advertising rules and FTC substantiation. Safe phrasing: "smile design for metro Atlanta", "designed for your face, not from a template".
 - [ ] Run final copy past the GA board's advertising rules before launch (testimonials, "specialist" language, financing terms).
 - [ ] Intro sequence: confirm with Brady it should stay once-per-session (not once-per-visit) and that the reel's first frames (still the Prime title card until re-trimmed) are acceptable inside the letters.
