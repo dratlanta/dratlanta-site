@@ -245,7 +245,7 @@ export default function ShadeStudio({ compact = false }: { compact?: boolean }) 
         <div className={styles.foot}>
           <p className="small">
             {compact
-              ? 'A screen can only approximate this. The real decision happens with shade tabs against your skin, in daylight, with Dr. Ennuson.'
+              ? 'A screen can only approximate this. The real decision happens with shade tabs against your skin, in daylight, with our doctor.'
               : 'This approximates how value and cast interact. In the chair we do it with physical shade tabs against your skin, in daylight-balanced light, photographed for the lab.'}
           </p>
           <Link className="btn solid" href="/consultation/">Pick your shade in daylight</Link>

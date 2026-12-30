@@ -8,7 +8,7 @@ import { pageGraph } from '@/lib/schema';
 
 const META = {
   title: 'Get a Photo Estimate in Metro Atlanta | Dr. Atlanta',
-  description: 'Upload your photos for a preliminary quote within 24 hours, or request a virtual consultation with Dr. Atlanta. Final pricing requires an in-person exam and X-rays.',
+  description: 'Upload your photos for a preliminary quote within 24 hours, or request a consultation with Dr. Atlanta. We work with patients who can visit our Lawrenceville office. Final pricing requires an in-person exam.',
   path: '/consultation/',
 };
 export const metadata = pageMeta(META);
@@ -28,7 +28,7 @@ export default function Consultation() {
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              Submit your goals and clear photos. Dr. Atlanta will personally review your completed intake and email a preliminary quote within 24 hours. You can also request a virtual consultation after submitting.
+              Submit your goals and clear photos. Dr. Atlanta will personally review your completed intake and email a preliminary quote within 24 hours. We work with patients who can visit our Lawrenceville office. The form will ask for your ZIP code, start timing, and budget or monthly payment preference.
             </p>
           </div>
         </div>
@@ -41,14 +41,14 @@ export default function Consultation() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/consult-screen.webp" alt="Dr. Ennuson walking a patient through images on screen" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/consult-screen.webp" alt="Our doctor walking a patient through images on screen" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13">
             <h2 style={{ marginBottom: 'clamp(32px, 5vw, 64px)', maxWidth: '12em' }}>What happens next.</h2>
           <ol className="steps" style={{ listStyle: 'none', gridTemplateColumns: 'repeat(2, 1fr)' }}>
             <li className="step">
               <h3>Share your goals</h3>
-              <p>Complete the intake and upload clear photos of your smile. Include recent X-rays if you have them.</p>
+              <p>Complete the intake and upload clear photos of your smile. Include your ZIP code, when you would like to start, and whether you prefer a budget figure or a monthly payment option. Include recent X-rays if you have them.</p>
             </li>
             <li className="step">
               <h3>Choose your next step</h3>
@@ -60,7 +60,7 @@ export default function Consultation() {
             </li>
             <li className="step">
               <h3>Confirm in person</h3>
-              <p>Before treatment, an in-person exam and necessary X-rays confirm the recommendations and final price. We will explain any changes so you can decide how to proceed.</p>
+              <p>Before treatment, an in-person exam at our Lawrenceville office and necessary X-rays confirm the recommendations and final price. We will explain any changes so you can decide how to proceed.</p>
             </li>
           </ol>
           </div>
@@ -71,12 +71,12 @@ export default function Consultation() {
         <div className="wrap">
           <div className="grid" style={{ marginBottom: 'clamp(28px, 4vw, 44px)' }}>
             <div className="c-1-6"><h2>When you visit.</h2></div>
-            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">{SITE.practice}, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed practice in metro Atlanta you can walk into. <Link className="link" href="/contact/">Directions and contact</Link>.</p></div>
+            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed practice in metro Atlanta you can walk into. <Link className="link" href="/contact/">Directions and contact</Link>.</p></div>
           </div>
           <div className="gal3">
             <figure><Photo src="/photos/reception.webp" alt="The reception desk" width={1024} height={1535} ratio="4 / 5" sizes="(max-width: 960px) 100vw, 33vw" /><figcaption>Reception</figcaption></figure>
             <figure><Photo src="/photos/treatment-room.webp" alt="A treatment room" width={1024} height={1535} ratio="4 / 5" sizes="(max-width: 960px) 100vw, 33vw" /><figcaption>Treatment room</figcaption></figure>
-            <figure><Photo src="/photos/operatory-light.webp" alt="Dr. Ennuson adjusting the operatory light" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 33vw" /><figcaption>Operatory</figcaption></figure>
+            <figure><Photo src="/photos/operatory-light.webp" alt="Our doctor adjusting the operatory light" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 33vw" /><figcaption>Operatory</figcaption></figure>
           </div>
         </div>
       </section>
@@ -93,7 +93,7 @@ export default function Consultation() {
               <div><dt>Bring</dt><dd>Records of previous cosmetic work, especially if it was done abroad or you are unhappy with it.</dd></div>
               <div><dt>Leave with</dt><dd>An honest answer on whether veneers suit you, and what else would work if they do not.</dd></div>
               <div><dt>Leave with</dt><dd>A shade direction chosen against your skin in daylight.</dd></div>
-              <div><dt>Leave with</dt><dd>The number of visits and the full price in writing. Full-arch is $8,999, the same as <Link className="link" href="/pricing/">the pricing page</Link>.</dd></div>
+              <div><dt>Leave with</dt><dd>The number of visits and the full price in writing. Signature packages start at the figures on <Link className="link" href="/pricing/">the pricing page</Link>, confirmed after the exam.</dd></div>
             </dl>
           </div>
         </div>

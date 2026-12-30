@@ -19,7 +19,7 @@ Key facts:
 - MINT: fashion-brand black/mint, best gallery format (named cases: Clara, JD, Lilia, Dante, William + downloadable Lookbook), veneers concierge chat, free consult.
 
 ## Positioning takeaways
-1. Own price transparency ($8,999 + one compliant monthly example) — empty lane.
+1. Own price transparency (the former full-arch price + one compliant monthly example) — empty lane.
 2. Lead with the named, licensed doctor (beats MINT anonymity + ACCD dilution); pursue AACD membership early.
 3. Melanin-rich shade expertise = the wedge; no competitor mentions it.
 4. Out-gallery MINT with 100% real patients + "no models, no filters" pledge.

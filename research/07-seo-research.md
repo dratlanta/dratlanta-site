@@ -41,7 +41,7 @@ Three research tracks (keywords and competitors, technical/schema/local, AI sear
 
 **Structured data** (`lib/schema.ts`)
 - Site graph: WebSite, Dentist (address, geo, areaServed, services, price), Person (DDS, alumniOf, license credential), and the host practice, cross-referenced by `@id`.
-- Page nodes: MedicalWebPage, ProfilePage, CollectionPage with ImageObject credits, Service with the $8,999 Offer, FAQPage.
+- Page nodes: MedicalWebPage, ProfilePage, CollectionPage with ImageObject credits, Service with the the former full-arch price Offer, FAQPage.
 - Deliberately absent: Review/AggregateRating (ineligible on your own business and a policy risk; the live site declares a 5.0/500 rating that should go), opening hours and license number (not confirmed), breadcrumbs (desktop-only, and no visible trail to match).
 - FAQ rich results were retired by Google on 7 May 2026. The markup is kept because it is harmless and other engines read it, but nothing is expected from it.
 
@@ -75,7 +75,7 @@ Three research tracks (keywords and competitors, technical/schema/local, AI sear
 |---|---|---|
 | / | veneers atlanta, smile makeover atlanta | Veneers & Smile Makeovers in Metro Atlanta \| Dr. Atlanta |
 | /veneers/ | porcelain veneers atlanta | Porcelain Veneers in Metro Atlanta \| Dr. Eric Ennuson, DDS |
-| /pricing/ | veneers cost atlanta | Veneer Cost in Metro Atlanta: $8,999 Full Arch \| Dr. Atlanta |
+| /pricing/ | veneers cost atlanta | Veneer Cost in Metro Atlanta: the former full-arch price Full Arch \| Dr. Atlanta |
 | /results/ | veneers before and after atlanta | Veneers Before and After, Metro Atlanta \| Dr. Atlanta |
 | /smile-design/ | veneer shade for skin tone | Veneer Shade Guide: Match Your Skin Tone \| Dr. Atlanta |
 | /consultation/ | veneer consultation atlanta | Book a Veneer Consultation in Metro Atlanta \| Dr. Atlanta |

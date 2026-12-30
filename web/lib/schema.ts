@@ -1,4 +1,5 @@
 import { SITE } from './site';
+import { SIGNATURE, formatUsd } from './packages';
 
 const ID = {
   site: `${SITE.url}/#website`,
@@ -31,12 +32,12 @@ export const siteGraph = {
       '@id': ID.dentist,
       name: SITE.name,
       alternateName: [SITE.doctor, 'Smiles by Dr. Atlanta'],
-      description: 'Porcelain veneers, smile makeovers, and veneer correction by Dr. Eric Ennuson, DDS, serving metro Atlanta from Lawrenceville, Georgia.',
+      description: 'Porcelain veneers, smile makeovers, and veneer correction by Dr. Atlanta, serving metro Atlanta from Lawrenceville, Georgia.',
       url: `${SITE.url}/`,
       logo: `${SITE.url}/og/icon-512.png`,
       image: [`${SITE.url}/og/default.jpg`, `${SITE.url}/photos/ennuson-hallway.webp`, `${SITE.url}/photos/brush-sign.webp`],
       email: SITE.email,
-      priceRange: '$8,999 full-arch smile design',
+      priceRange: `${formatUsd(SIGNATURE.startingAt)} Signature Full Arch, starting at`,
       isAcceptingNewPatients: true,
       medicalSpecialty: 'https://schema.org/Dentistry',
       address,
@@ -55,9 +56,7 @@ export const siteGraph = {
     {
       '@type': 'Person',
       '@id': ID.person,
-      name: 'Eric Ennuson',
-      honorificPrefix: 'Dr.',
-      honorificSuffix: 'DDS',
+      name: 'Dr. Atlanta',
       jobTitle: 'Dentist',
       url: `${SITE.url}/about/`,
       image: `${SITE.url}/photos/ennuson-hallway.webp`,
@@ -113,4 +112,3 @@ export const faq = (items: [string, string][]) => ({
   '@type': 'FAQPage',
   mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 });
-  

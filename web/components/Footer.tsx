@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <h2 className="ftr-h">{SITE.doctor}</h2>
             <address style={{ fontStyle: 'normal' }}>
-              <p>at {SITE.practice}<br />{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.postal}</p>
+              <p>Lawrenceville office<br />{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.postal}</p>
             </address>
             <p style={{ marginTop: 14 }}><a className="link" href="/consultation/#book">Get a 24-hour quote</a></p>
             <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
@@ -28,7 +28,7 @@ export default function Footer() {
           <div>
             <h2 className="ftr-h">Practice</h2>
             <ul>
-              <li><Link href="/about/">Dr. Ennuson</Link></li>
+              <li><Link href="/about/">Our doctor</Link></li>
               <li><Link href="/pricing/">Veneer pricing and monthly payment options</Link></li>
               <li><Link href="/consultation/">Get a 24-hour quote</Link></li>
               <li><Link href="/veneers-lawrenceville-ga/">Veneers in Lawrenceville, GA</Link></li>

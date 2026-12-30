@@ -7,9 +7,10 @@ import Qa, { type QaItem } from '@/components/Qa';
 import PageNote, { SOURCES } from '@/components/PageNote';
 import { pageMeta } from '@/lib/site';
 import { pageGraph, service, faq } from '@/lib/schema';
+import { SIGNATURE, formatUsd } from '@/lib/packages';
 
 const META = {
-  title: 'Porcelain Veneers in Metro Atlanta | Dr. Eric Ennuson, DDS',
+  title: 'Porcelain Veneers in Metro Atlanta | Dr. Atlanta',
   description: 'Porcelain veneers by a licensed dentist serving metro Atlanta and Gwinnett: who they suit, how much tooth is removed, the visits, lifespan, and cost.',
   path: '/veneers/',
   image: '/og/veneers.jpg',
@@ -31,15 +32,15 @@ const QA: QaItem[] = [
     a: <>Veneers look fake for two reasons: one flat shade of white, and shapes that ignore the face around them. Here the shade and translucency are <Link className="link" href="/smile-design/">matched to your skin</Link> and the shapes are designed from your facial photography.</> },
   { q: 'What if I hate them?', text: 'You approve a wax-up preview, then wear trial temporaries shaped like the final design in your real life. The design is revised until you approve it. Porcelain is only made from a design you have already lived with.',
     a: 'You approve a wax-up you can hold, then wear trial temporaries shaped like the final design in your real life: talking, eating, photographs. The design is revised until you approve it. Porcelain is only made from a design you have already lived with.' },
-  { q: 'How much do veneers cost?', text: 'A full-arch smile design is $8,999, published on the pricing page. Smaller cases are quoted in writing at the consultation. Monthly payment options are available through third-party lenders, subject to credit approval.',
-    a: <>A full-arch smile design is $8,999, published on the <Link className="link" href="/pricing/">pricing page</Link> and the same everywhere. Smaller cases are quoted in writing at your consultation. Monthly payment options through third-party lenders is available, subject to credit approval.</> },
+  { q: 'How much do veneers cost?', text: `Signature Full Arch starts at ${formatUsd(SIGNATURE.startingAt)}, ${SIGNATURE.monthlyLine}. Figures are pending an in-office exam. A monthly payment option is available.`,
+    a: <>Signature Full Arch starts at {formatUsd(SIGNATURE.startingAt)}, {SIGNATURE.monthlyLine}, published on the <Link className="link" href="/pricing/">pricing page</Link>. Figures are pending an in-office exam. A monthly payment option is available.</> },
 ];
 
 const visits = [
-  { t: 'Consultation', b: 'Start with your photos. Photography, facial analysis, a gum health check, and an honest answer to whether veneers are right for you at all.', src: '/photos/consult-screen.webp', alt: 'Dr. Ennuson reviewing images with a patient at a veneer consultation' },
-  { t: 'Smile planning', b: 'Shade chosen against your skin in daylight, a wax-up preview of the design, and the full price in writing.', src: '/photos/consult-whitecoat.webp', alt: 'Dr. Eric Ennuson, DDS, during smile planning' },
-  { t: 'Prep and temporaries', b: 'Conservative preparation, fully numbed. You leave the same day wearing temporaries shaped like your final design.', src: '/photos/loupes-side.webp', alt: 'Dr. Ennuson in magnification loupes during veneer preparation' },
-  { t: 'Final placement', b: 'Your porcelain is bonded, the bite is refined, and you get a written care plan for the next ten to fifteen years.', src: '/photos/chairside.webp', alt: 'Dr. Ennuson bonding porcelain veneers at final placement' },
+  { t: 'Consultation', b: 'Start with your photos. Photography, facial analysis, a gum health check, and an honest answer to whether veneers are right for you at all.', src: '/photos/consult-screen.webp', alt: 'Our doctor reviewing images with a patient at a veneer consultation' },
+  { t: 'Smile planning', b: 'Shade chosen against your skin in daylight, a wax-up preview of the design, and the full price in writing.', src: '/photos/consult-whitecoat.webp', alt: 'Our doctor during smile planning' },
+  { t: 'Prep and temporaries', b: 'Conservative preparation, fully numbed. You leave the same day wearing temporaries shaped like your final design.', src: '/photos/loupes-side.webp', alt: 'Our doctor in magnification loupes during veneer preparation' },
+  { t: 'Final placement', b: 'Your porcelain is placed, the bite is refined, and you get a written care plan for the next ten to fifteen years.', src: '/photos/chairside.webp', alt: 'Our doctor placing porcelain veneers at final placement' },
 ];
 
 const vs = [
@@ -56,7 +57,7 @@ export default function Veneers() {
       <JsonLd data={pageGraph({
         path: META.path, name: META.title, description: META.description, type: 'MedicalWebPage',
         extra: [
-          service(META.path, 'Porcelain veneers', 'Lab-fabricated porcelain veneers placed by a licensed dentist, with the design approved through a wax-up and trial temporaries before fabrication.', { price: '8999', description: 'Full-arch smile design, up to ten porcelain veneers' }),
+          service(META.path, 'Porcelain veneers', 'Lab-fabricated porcelain veneers placed by a licensed dentist, with the design approved through a wax-up and trial temporaries before fabrication.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}, up to ten porcelain veneers` }),
           faq(QA.map((x) => [x.q, x.text])),
         ],
       })} />
@@ -73,8 +74,8 @@ export default function Veneers() {
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
               A porcelain veneer is a thin ceramic shell, made in a dental lab and bonded to the front of a tooth to change its
-              color, shape, or size. Dr. Eric Ennuson, DDS, places them for patients across metro Atlanta from his practice in
-              Lawrenceville. He removes only what the porcelain needs to fit and last, and you approve the design before anything
+              color, shape, or size. Dr. Atlanta places them for patients across metro Atlanta from our Lawrenceville office.
+              Our doctor removes only what the porcelain needs to fit and last, and you approve the design before anything
               permanent happens.
             </p>
           </div>
@@ -184,7 +185,7 @@ export default function Veneers() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-6">
-            <Photo src="/photos/loupes-macro.webp" alt="Close-up of Dr. Ennuson's magnification loupes and headlight" width={1024} height={626} ratio="4 / 3" />
+            <Photo src="/photos/loupes-macro.webp" alt="Close-up of our doctor's magnification loupes and headlight" width={1024} height={626} ratio="4 / 3" />
           </div>
           <div className="c-7-13" style={{ alignSelf: 'center' }}>
             <h2>Why porcelain, not composite.</h2>

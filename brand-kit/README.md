@@ -20,9 +20,9 @@ The logo is typographic: **Dr. Atlanta** set in Newsreader (weight 400, −0.015
 
 ## Facts that must stay exact
 
-- Name: **Dr. Atlanta Cosmetic Dentistry**. Doctor: **Dr. Eric Ennuson, DDS** — USC Herman Ostrow School of Dentistry, licensed by the Georgia Board of Dentistry.
-- Positioning: smile design and porcelain veneers for **metro Atlanta**. The street address (at BRUSH Dentistry, 1475 Buford Dr, Lawrenceville, GA 30043) appears only in footers, contact blocks and schema — never as the lead.
-- Price: a full-arch smile design is **$8,999**, published and confirmed in writing before treatment. Monthly figures must travel with their terms (representative example: 36 payments at 0% APR, $0 down; subject to credit approval; lenders Cherry, Sunbit, HFD).
+- Name: **Dr. Atlanta Cosmetic Dentistry**. Doctor: **our doctor / Dr. Atlanta** — USC Herman Ostrow School of Dentistry, licensed by the Georgia Board of Dentistry.
+- Positioning: smile design and porcelain veneers for **metro Atlanta**. The street address (Lawrenceville office, 1475 Buford Dr, Lawrenceville, GA 30043) appears only in footers, contact blocks and schema — never as the lead.
+- Price: Signature Full Arch starts at **$12,900**, about **$358/month** with an approved monthly payment option. Full-Mouth Signature starts at **$23,900**, about **$663/month**. All figures are starting-at and pending an in-office exam. Package data lives in `web/lib/packages.ts`.
 - Phone: (404) 383-4574. Evening and weekend consultations.
 
 ## Words that are off-limits

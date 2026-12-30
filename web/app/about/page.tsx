@@ -8,8 +8,8 @@ import { SITE, pageMeta } from '@/lib/site';
 import { pageGraph } from '@/lib/schema';
 
 const META = {
-  title: 'Eric Ennuson, DDS | Veneers & Smile Design, Metro Atlanta',
-  description: 'Dr. Eric Ennuson, DDS, is a USC-trained, Georgia-licensed dentist focused on porcelain veneers and smile makeovers, practicing in Lawrenceville, GA.',
+  title: 'Our Doctor | Veneers & Smile Design, Metro Atlanta',
+  description: 'Dr. Atlanta is a USC-trained, Georgia-licensed dentist focused on porcelain veneers and smile makeovers, seeing patients in Lawrenceville, GA.',
   path: '/about/',
   image: '/og/about.jpg',
 };
@@ -23,14 +23,14 @@ export default function About() {
         <div className="wrap grid">
           <div className="c-1-11">
             <h1>
-              <span className="rise"><span>Eric Ennuson, DDS.</span></span>
+              <span className="rise"><span>Our doctor.</span></span>
               <span className="rise"><span style={{ ['--d' as string]: '0.1s' }}><em>Known as Dr. Atlanta.</em></span></span>
             </h1>
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              Dr. Eric Ennuson is a dentist trained at the USC Herman Ostrow School of Dentistry and licensed by the Georgia Board of
-              Dentistry. He sees patients from across metro Atlanta at BRUSH Dentistry in Lawrenceville, and his practice is focused on
+              Our doctor is a dentist trained at the USC Herman Ostrow School of Dentistry and licensed by the Georgia Board of
+              Dentistry. Patients from across metro Atlanta are seen at our Lawrenceville office, and the work is focused on
               one thing: porcelain veneers and smile makeovers built on photography, facial analysis, and modern porcelain.
             </p>
           </div>
@@ -39,7 +39,7 @@ export default function About() {
 
       <section className="wrap grid" style={{ paddingBottom: 'var(--rhythm)' }}>
         <div className="c-1-6">
-          <Photo src="/photos/ennuson-hallway.webp" alt="Dr. Eric Ennuson, arms crossed, in the practice hallway" width={1024} height={1535} />
+          <Photo src="/photos/ennuson-hallway.webp" alt="Our doctor, arms crossed, in the practice hallway" width={1024} height={1535} />
         </div>
         <div className="c-7-13" style={{ alignSelf: 'center' }}>
           <p className="statement">
@@ -53,7 +53,7 @@ export default function About() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/reception.webp" alt="Dr. Ennuson at the BRUSH Dentistry reception" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/reception.webp" alt="Our doctor at the Lawrenceville reception" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13">
             <h2 style={{ marginBottom: 'clamp(28px, 4vw, 48px)' }}>The paperwork matters.</h2>
@@ -61,7 +61,7 @@ export default function About() {
               <div><dt>Degree</dt><dd>Doctor of Dental Surgery, USC Herman Ostrow School of Dentistry</dd></div>
               <div><dt>License</dt><dd>Georgia Board of Dentistry. <a className="link" href={SITE.licenseLookup} target="_blank" rel="noopener">Verify any Georgia dentist&rsquo;s license</a> at the board&rsquo;s public lookup, including this one.</dd></div>
               <div><dt>Focus</dt><dd><Link className="link" href="/veneers/">Porcelain veneers</Link>, smile makeovers, and <Link className="link" href="/fix-botched-veneers/">correction of veneer work done elsewhere</Link>.</dd></div>
-              <div><dt>Practice</dt><dd>{SITE.practice}, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed address you can walk into. <Link className="link" href="/contact/">Directions</Link></dd></div>
+              <div><dt>Office</dt><dd>Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed address you can walk into. <Link className="link" href="/contact/">Directions</Link></dd></div>
               <div><dt>Get started</dt><dd><a className="link" href="/consultation/#book">Get a 24-hour quote</a></dd></div>
             </dl>
           </div>
@@ -71,7 +71,7 @@ export default function About() {
       <section className="band" style={{ paddingBottom: 0 }}>
         <div className="wrap">
           <div className="grid" style={{ marginBottom: 'clamp(28px, 4vw, 44px)' }}>
-            <div className="c-1-6"><h2>How Dr. Ennuson works.</h2></div>
+            <div className="c-1-6"><h2>How our doctor works.</h2></div>
             <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Four habits that do not change from case to case.</p></div>
           </div>
           <ol className="qs">
@@ -94,7 +94,7 @@ export default function About() {
           <div className="c-6-13">
             <p className="lede">
               Every case here is photographed the same way, planned the same way, and priced the same way. The license is public, the
-              address is real, and the number on this site is the number you pay.
+              address is real, and the starting figure on this site is confirmed in writing after the exam.
             </p>
             <ProofCards cards={proof} />
             <div className="btn-row" style={{ marginTop: 32 }}>

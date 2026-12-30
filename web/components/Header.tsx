@@ -8,6 +8,7 @@ import { AnimatePresence, LayoutGroup, motion } from 'motion/react';
 import Magnet from '@/components/Magnet';
 import { ShineBorder } from '@/components/ui/shine-border';
 import { NumberTicker } from '@/components/ui/number-ticker';
+import { SIGNATURE } from '@/lib/packages';
 
 type Peek = { title: string; body: string; img: string; links: { href: string; label: string }[]; price?: boolean };
 
@@ -25,7 +26,7 @@ const items: { href: string; label: string; peek: Peek }[] = [
     href: '/smile-design/', label: 'Shade studio',
     peek: {
       title: 'White is not one color.',
-      body: 'Try porcelain shades against your own tone, then do it for real in daylight with Dr. Ennuson.',
+      body: 'Try porcelain shades against your own tone, then do it for real in daylight with our doctor.',
       img: '/photos/loupes-side.webp',
       links: [{ href: '/smile-design/', label: 'Open the studio' }, { href: '/smile-design/#chart', label: 'The shade chart, in plain terms' }],
     },
@@ -42,15 +43,15 @@ const items: { href: string; label: string; peek: Peek }[] = [
   {
     href: '/pricing/', label: 'Pricing',
     peek: {
-      title: 'The price is the price.',
-      body: 'Full-arch smile design, published and confirmed in writing before treatment. Monthly payment options through Cherry, Sunbit, and HFD.',
+      title: 'Starting at, monthly first.',
+      body: 'Signature Full Arch porcelain veneers, starting at a published figure and confirmed after an in-office exam. Monthly payment option available.',
       img: '/photos/operatory-light.webp',
       links: [{ href: '/pricing/', label: 'Monthly payment calculator' }, { href: '/pricing/#cost', label: 'What changes the cost' }],
       price: true,
     },
   },
   {
-    href: '/about/', label: 'Dr. Ennuson',
+    href: '/about/', label: 'Our doctor',
     peek: {
       title: 'USC Herman Ostrow. Licensed in Georgia.',
       body: 'Photography-led planning, conservative by conviction, and a written price before anything is permanent.',
@@ -193,10 +194,9 @@ export default function Header() {
                 <div className="hd-peek-side">
                   {active.price && (
                     <div className="hd-peek-price">
-                      <span className="hd-peek-price-k">Full-arch smile design, from</span>
-                      <span className="hd-peek-price-v">$<NumberTicker value={250} startValue={190} delay={0.1} /><span className="hd-peek-price-u">/mo</span></span>
-                      {/* Reg Z: a stated payment travels with its term, down payment and APR. */}
-                      <span className="hd-peek-price-s">36 payments at 0% APR, $0 down, on the $8,999 full arch. Representative example; subject to credit approval.</span>
+                      <span className="hd-peek-price-k">Signature Full Arch, as low as about</span>
+                      <span className="hd-peek-price-v">$<NumberTicker value={SIGNATURE.monthly} startValue={280} delay={0.1} /><span className="hd-peek-price-u">/mo</span></span>
+                      <span className="hd-peek-price-s">{SIGNATURE.monthlyLine}. Starting at, pending an in-office exam.</span>
                     </div>
                   )}
                   <ul className="hd-peek-links">

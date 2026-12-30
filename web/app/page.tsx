@@ -14,10 +14,11 @@ import { proof } from '@/lib/content';
 import JsonLd from '@/components/JsonLd';
 import { pageMeta } from '@/lib/site';
 import { pageGraph } from '@/lib/schema';
+import { FULL_MOUTH, SIGNATURE, formatUsd } from '@/lib/packages';
 
 const META = {
   title: 'Veneers & Smile Makeovers in Metro Atlanta | Dr. Atlanta',
-  description: 'Porcelain veneers and smile makeovers by Dr. Eric Ennuson, DDS, a licensed dentist serving metro Atlanta from Lawrenceville, GA. $8,999 full arch, published.',
+  description: `Porcelain veneers and smile makeovers by Dr. Atlanta, a licensed dentist serving metro Atlanta from Lawrenceville, GA. Signature Full Arch starting at ${formatUsd(SIGNATURE.startingAt)}, ${SIGNATURE.monthlyLine}.`,
   path: '/',
 };
 export const metadata = pageMeta(META);
@@ -26,22 +27,22 @@ const steps = [
   {
     title: 'Talk first',
     body: 'Start with your photos. What you want changed, what worries you, what your timeline and budget look like. No chair yet, no instruments, and an honest answer if veneers are not right for you.',
-    src: '/photos/consult-screen.webp', alt: 'Dr. Ennuson reviewing images on screen with a patient at a veneer consultation', pos: '50% 12%',
+    src: '/photos/consult-screen.webp', alt: 'Our doctor reviewing images on screen with a patient at a veneer consultation', pos: '50% 12%',
   },
   {
     title: 'Photographs and a plan',
     body: 'Calibrated photography, facial analysis, a gum health check. Shade is chosen against your skin in daylight. You leave with the full price in writing.',
-    src: '/photos/plan-laptop.webp', alt: 'Dr. Eric Ennuson, DDS, in a white coat planning a case at a laptop with his assistant', pos: '50% 34%',
+    src: '/photos/plan-laptop.webp', alt: 'Our doctor in a white coat planning a case at a laptop with an assistant', pos: '50% 34%',
   },
   {
     title: 'Try the smile before it exists',
     body: 'A wax-up you can hold, then trial temporaries shaped like the final design that you wear in real life. The design changes until you approve it.',
-    src: '/photos/loupes-side.webp', alt: 'Dr. Ennuson wearing magnification loupes during veneer preparation', pos: '50% 46%',
+    src: '/photos/loupes-side.webp', alt: 'Our doctor wearing magnification loupes during veneer preparation', pos: '50% 46%',
   },
   {
     title: 'Porcelain, placed',
     body: 'Lab-made porcelain bonded by a licensed dentist, the bite refined, and a written care plan for the next ten to fifteen years.',
-    src: '/photos/chairside.webp', alt: 'Dr. Ennuson placing porcelain veneers chairside', pos: '50% 42%',
+    src: '/photos/chairside.webp', alt: 'Our doctor placing porcelain veneers chairside', pos: '50% 42%',
   },
 ];
 
@@ -63,7 +64,7 @@ export default function Home() {
       <section className="band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/brush-sign.webp" alt="Dr. Ennuson in front of the practice sign" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/brush-sign.webp" alt="Our doctor in front of the practice sign" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13">
             <h2>Licensed. Trained. Findable.</h2>
@@ -149,7 +150,7 @@ export default function Home() {
             <div className="c-7-13" style={{ alignSelf: 'end' }}>
               <p className="lede">
                 The same porcelain reads differently on every face, which is why shade is chosen against your skin in daylight
-                and never off a chart. Here is the idea, roughly — then you do it for real with Dr. Ennuson.
+                and never off a chart. Here is the idea, roughly — then you do it for real with our doctor.
               </p>
             </div>
           </div>
@@ -161,11 +162,12 @@ export default function Home() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-5">
-            <h2>The number, before the chair.</h2>
+            <h2>The monthly figure, before the chair.</h2>
             <p className="lede" style={{ marginTop: 20 }}>
-              Most practices will not tell you what veneers cost until you are in the chair. We publish it. Slide to see it by the month.
+              Signature Full Arch is {SIGNATURE.monthlyLine}. Starting at {formatUsd(SIGNATURE.startingAt)}, pending an in-office exam.
+              Full-Mouth Signature is {FULL_MOUTH.monthlyLine}. Slide to see the month.
             </p>
-            <p style={{ marginTop: 24 }}><Link className="link" href="/pricing/">What the price includes</Link></p>
+            <p style={{ marginTop: 24 }}><Link className="link" href="/pricing/">What a Signature plan includes</Link></p>
           </div>
           <div className="c-7-13">
             <PaymentSlider dark />
@@ -203,7 +205,7 @@ export default function Home() {
             </details>
             <details>
               <summary>Do I need a large down payment?</summary>
-              <p className="a">Many patients qualify for little or no money down through Cherry, Sunbit, or HFD. Seeing your options is a soft inquiry that does not affect your score, and the team can walk you through it at the consultation. The representative example on this page shows exactly how a plan is structured.</p>
+              <p className="a">A monthly payment option is available. Signature Full Arch is {SIGNATURE.monthlyLine}. Tell us your monthly payment preference when you request a photo estimate, and we will walk through it with the written plan.</p>
             </details>
             <p style={{ marginTop: 28 }}><Link className="btn solid" href="/consultation/">See what a consultation involves</Link></p>
           </div>
@@ -227,7 +229,7 @@ export default function Home() {
       <section className="band">
         <div className="wrap grid">
           <div className="c-1-5">
-            <Photo src="/photos/usc-headshot.webp" alt="Dr. Eric Ennuson in his USC Herman Ostrow School of Dentistry white coat" width={720} height={1080} ratio="4 / 5" position="50% 20%" />
+            <Photo src="/photos/usc-headshot.webp" alt="Our doctor in a USC Herman Ostrow School of Dentistry white coat" width={720} height={1080} ratio="4 / 5" position="50% 20%" />
           </div>
           <div className="c-7-13" style={{ alignSelf: 'center' }}>
             <TextScrub className="statement" text="He works the same way on every case: the photographs on the table, the shade tabs against the skin, the plan in writing before anything is permanent. Standards that hold whether anyone is watching or not." />
@@ -235,7 +237,7 @@ export default function Home() {
               <p>&ldquo;I flew in from California specifically for Dr. Atlanta&rsquo;s expertise. Worth every penny and every mile.&rdquo;</p>
               <cite>Jessica L., full smile makeover</cite>
             </blockquote>
-            <p style={{ marginTop: 24 }}><Link className="link" href="/about/">About Dr. Ennuson</Link></p>
+            <p style={{ marginTop: 24 }}><Link className="link" href="/about/">About our doctor</Link></p>
           </div>
         </div>
       </section>

@@ -5,8 +5,8 @@ export const SITE = {
   url: 'https://www.dratlanta.org',
   name: 'Dr. Atlanta Cosmetic Dentistry',
   shortName: 'Dr. Atlanta',
-  legalName: 'Eric Ennuson dba Smiles by Dr. Atlanta',
-  doctor: 'Dr. Eric Ennuson, DDS',
+  legalName: 'Smiles by Dr. Atlanta',
+  doctor: 'Dr. Atlanta',
   email: 'info@dratlanta.org',
   practice: 'BRUSH Dentistry',
   street: '1475 Buford Dr, Suite 204', // suite per brushdentistry.org; confirm with the practice
@@ -19,7 +19,7 @@ export const SITE = {
   practiceUrl: 'https://brushdentistry.org/',
   licenseLookup: 'https://gadch.mylicense.com/verification/',
   school: 'USC Herman Ostrow School of Dentistry',
-  /** Set to an ISO date only after Dr. Ennuson has actually read and approved the clinical copy. Until then no page claims a review. */
+  /** Set to an ISO date only after our doctor has actually read and approved the clinical copy. Until then no page claims a review. */
   clinicalReview: null as string | null,
   instagram: 'https://www.instagram.com/dr.atlanta',
   mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=1475+Buford+Dr%2C+Lawrenceville%2C+GA+30043',
@@ -47,4 +47,3 @@ export function pageMeta({ title, description, path, image = SITE.ogImage, noind
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
-  

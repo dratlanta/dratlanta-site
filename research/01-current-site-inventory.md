@@ -11,10 +11,10 @@ Canonical host: https://www.dratlanta.org. Platform: **Landingsite.ai** (Tailwin
 | "$149/mo" hero + 4 veneers $149/mo; 8–10 veneers $199/mo | Homepage |
 | 4 veneers $150/mo; 8–10 veneers **$300/mo** (Most Popular) | /pricing-financing |
 | "**$299**/mo with approved credit" | /smile-makeover |
-| Full arch **$8,999** → $750/$375/$250 (12/24/36 mo) | /pricing-financing |
+| Full arch **the former full-arch price** → $750/$375/$250 (12/24/36 mo) | /pricing-financing |
 | $0 down, 24–60 mo, 0% APR options, "98% approval", 60-sec approval | /pricing-financing + echoed |
 
-Note: $8,999 / 60mo ≈ $150/mo, yet 8–10 veneers "starting around $300/mo" — internally inconsistent.
+Note: the former full-arch price / 60mo ≈ $150/mo, yet 8–10 veneers "starting around $300/mo" — internally inconsistent.
 
 ## Liabilities to fix in rebuild
 - Fake address on /contact: "123 Peachtree Street NE, Atlanta, GA 30303". Real: BRUSH Dentistry, 1475 Buford Dr, Lawrenceville GA 30043 — never mentioned.

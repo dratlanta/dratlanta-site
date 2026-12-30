@@ -10,7 +10,7 @@ export const proof: Proof[] = [
   {
     k: 'Training', title: 'USC Herman Ostrow School of Dentistry',
     body: 'Photography-led planning and conservative preparation: the approach is to leave you the most tooth, and the most options, decades from now.',
-    href: '/about/', cta: 'About Dr. Ennuson',
+    href: '/about/', cta: 'About our doctor',
   },
   {
     k: 'Practice', title: 'A fixed address in metro Atlanta',
@@ -18,4 +18,3 @@ export const proof: Proof[] = [
     href: '/consultation/', cta: 'Get a 24-hour quote',
   },
 ];
-  

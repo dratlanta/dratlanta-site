@@ -120,10 +120,10 @@ export default function Hero() {
 
         <div ref={figure} className="cine-figure">
           <GlareHover width="100%" height="100%" background="transparent" borderRadius="22px" borderColor="rgba(242,241,237,0.18)" glareColor="#ffffff" glareOpacity={0.22} glareAngle={-32} glareSize={260} transitionDuration={900} className="cine-figure-glare">
-            <img src="/photos/ennuson-hallway.webp" alt="Dr. Eric Ennuson, DDS, in the practice hallway" width={1024} height={1535} className="cine-figure-img" fetchPriority="high" />
+            <img src="/photos/ennuson-hallway.webp" alt="Our doctor in the practice hallway" width={1024} height={1535} className="cine-figure-img" fetchPriority="high" />
           </GlareHover>
           <div className="cine-figure-cap">
-            <span className="cine-figure-name">Dr. Eric Ennuson, DDS</span>
+            <span className="cine-figure-name">Dr. Atlanta</span>
             <span className="cine-figure-sub">USC Herman Ostrow · Licensed, Georgia Board of Dentistry</span>
           </div>
         </div>
