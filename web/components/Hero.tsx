@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import GlareHover from '@/components/GlareHover';
 import IntroSequence from '@/components/IntroSequence';
+import { FULL_MOUTH, SIGNATURE, formatUsd } from '@/lib/packages';
+import PrequalLink from '@/components/PrequalLink';
 
 /** Background reel (1080p, muted, no audio track). */
 const HERO_VIDEO = '/video/reel.mp4';
@@ -13,7 +15,7 @@ const cases = [
   { src: '/photos/cases/sarah-after.webp', name: 'Sarah R.' },
   { src: '/photos/cases/charlotte-after.webp', name: 'Charlotte C.' },
   { src: '/photos/cases/dana-after.webp', name: 'Dana B.' },
-  { src: '/photos/cases/dov-after.webp', name: 'Dov G.' },
+  { src: '/photos/cases/case07-after.webp', name: 'Smile Transformation' },
 ];
 
 /**
@@ -95,12 +97,12 @@ export default function Hero() {
             <span className="rise"><span style={{ ['--d' as string]: '0.2s' }}><em>not from a template.</em></span></span>
           </h1>
           <p className="cine-lede">
-            Lab-made porcelain veneers, designed against your skin in daylight and placed by a licensed dentist serving
-            metro Atlanta. You approve the design before anything permanent happens.
+            Signature Full Arch starts at {formatUsd(SIGNATURE.startingAt)}, {SIGNATURE.monthlyLine}.
+            Full-Mouth Signature starts at {formatUsd(FULL_MOUTH.startingAt)}.
           </p>
           <div className="cine-actions">
-            <Link className="btn solid" href="/consultation/">Get a 24-hour quote</Link>
-            <Link className="btn" href="/results/">See the cases</Link>
+            <PrequalLink className="btn solid" label="See if you qualify" />
+            <Link className="btn" href="/consultation/">Get a photo estimate</Link>
           </div>
 
           <Link href="/results/" className="cine-cases" aria-label="See real patient transformations">

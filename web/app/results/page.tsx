@@ -22,7 +22,7 @@ const cases = [
   { id: 'dov', name: 'Dov G.', treatment: 'Porcelain veneers', ratio: '2 / 1' },
   { id: 'case05', name: 'Smile makeover', treatment: 'Porcelain veneers', ratio: '3 / 2' },
   { id: 'case06', name: 'Full-face transformation', treatment: 'Smile makeover', ratio: '1 / 1' },
-  { id: 'case07', name: 'Porcelain smile makeover', treatment: 'Porcelain veneers', ratio: '4 / 5', alt: 'Porcelain veneer smile makeover before and after' },
+  { id: 'case07', name: 'Smile Transformation', treatment: 'Smile Transformation', ratio: '4 / 5', alt: 'Smile Transformation before and after' },
 ];
 
 export default function Results() {
@@ -33,7 +33,7 @@ export default function Results() {
         extra: cases.flatMap((c) => (['before', 'after'] as const).map((k) => ({
           '@type': 'ImageObject',
           contentUrl: `${SITE.url}/photos/cases/${c.id}-${k}.webp`,
-          caption: `${c.name}, ${k} ${c.treatment.toLowerCase()} by Dr. Atlanta`,
+          caption: c.id === 'case07' ? `Smile Transformation, ${k}` : `${c.name}, ${k} ${c.treatment.toLowerCase()} by Dr. Atlanta`,
           creditText: SITE.name,
           creator: { '@id': `${SITE.url}/#dentist` },
           copyrightNotice: `© ${SITE.name}`,
