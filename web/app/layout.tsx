@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     template: '%s | Dr. Atlanta',
   },
   description:
-    'Porcelain veneers and smile makeovers by Dr. Eric Ennuson, DDS, a licensed dentist serving metro Atlanta from Lawrenceville, GA. $8,999 full arch, published.',
+    'Porcelain veneers and smile makeovers by Dr. Atlanta, a licensed dentist serving metro Atlanta from Lawrenceville, GA. Signature Full Arch starting at $12,900, with a monthly payment option.',
   applicationName: SITE.name,
   authors: [{ name: SITE.doctor, url: `${SITE.url}/about/` }],
   formatDetection: { telephone: true, address: true, email: true },

@@ -11,7 +11,7 @@ import { pageGraph, faq } from '@/lib/schema';
 
 const META = {
   title: 'Veneer Shade Guide: Match Your Skin Tone | Dr. Atlanta',
-  description: 'Which veneer shade suits your skin tone and undertone? Try porcelain shades in the interactive studio, then choose in daylight with Dr. Eric Ennuson, DDS.',
+  description: 'Which veneer shade suits your skin tone and undertone? Try porcelain shades in the interactive studio, then choose in daylight with our doctor.',
   path: '/smile-design/',
   image: '/og/shade.jpg',
 };
@@ -110,7 +110,7 @@ export default function SmileDesign() {
       <section className="band">
         <div className="wrap grid">
           <div className="c-1-6">
-            <Photo src="/photos/loupes-side.webp" alt="Dr. Ennuson wearing magnification loupes, lit from the window" width={1024} height={1536} />
+            <Photo src="/photos/loupes-side.webp" alt="Our doctor wearing magnification loupes, lit from the window" width={1024} height={1536} />
           </div>
           <div className="c-7-13" style={{ alignSelf: 'center' }}>
             <h2>The lab sees what we see.</h2>

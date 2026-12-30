@@ -7,28 +7,28 @@ import Qa, { type QaItem } from '@/components/Qa';
 import PageNote from '@/components/PageNote';
 import { pageMeta } from '@/lib/site';
 import { pageGraph, service, faq } from '@/lib/schema';
+import { FULL_MOUTH, INCLUSIONS, PACKAGES, SIGNATURE, STARTING_NOTE, formatUsd } from '@/lib/packages';
+import PrequalLink from '@/components/PrequalLink';
 
 const META = {
-  title: 'Veneer Cost in Metro Atlanta: $8,999 Full Arch | Dr. Atlanta',
-  description: 'Veneers cost $8,999 for a full-arch smile design with Dr. Eric Ennuson, DDS. See what is included, what changes the price, and how monthly payment options work.',
+  title: 'Porcelain Veneer Packages in Metro Atlanta | Dr. Atlanta',
+  description: `Signature Full Arch porcelain veneers start at ${formatUsd(SIGNATURE.startingAt)}, ${SIGNATURE.monthlyLine}. Full-Mouth Signature starts at ${formatUsd(FULL_MOUTH.startingAt)}. Pending an in-office exam.`,
   path: '/pricing/',
   image: '/og/pricing.jpg',
 };
 export const metadata = pageMeta(META);
 
 const QA: QaItem[] = [
-  { q: 'How much do veneers cost in metro Atlanta?', text: 'At this practice a full-arch porcelain veneer smile design is $8,999, covering up to ten lab-made veneers, planning, temporaries, and placement. Cases of one to eight veneers are quoted in writing at the consultation.',
-    a: 'At this practice a full-arch porcelain veneer smile design is $8,999. That covers up to ten lab-made veneers, planning, temporaries, and placement. Cases of one to eight veneers are quoted in writing at the consultation, before you decide anything.' },
-  { q: 'Why do other practices hide their prices?', text: 'Often because the price is decided in the chair, where it is harder to say no. Publishing the number lets you decide whether veneers fit your life before you talk to anyone.',
-    a: 'Often because the price is decided in the chair, where it is harder to say no. We think you should be able to decide whether veneers fit your life from your couch, at midnight, without talking to anyone. That is why the number is published.' },
-  { q: 'Will my quote change after the consultation?', text: 'Full-arch is $8,999. If your case needs other work first, such as gum therapy or a filling, it is identified at the exam, priced separately in writing, and explained before anything starts.',
-    a: 'Full-arch is $8,999, the number you see here. If your case needs other work first, such as gum therapy or a filling, it is identified at the exam, priced separately in writing, and explained before anything starts.' },
-  { q: 'Can I pay monthly?', text: 'Yes. Monthly payment options are offered through third-party lenders Cherry, Sunbit, and HFD, on terms the lender sets, subject to credit approval. The representative example on this page shows how one plan is structured.',
-    a: 'Yes. Monthly payment options are offered through third-party lenders (Cherry, Sunbit, and HFD) on terms the lender sets, subject to credit approval. The representative example above shows exactly how one plan is structured, including the total you would pay.' },
-  { q: 'Does checking my options hurt my credit?', text: 'Seeing what you may qualify for is a soft inquiry and does not affect your score. A hard inquiry happens only if you accept a plan, and the lender tells you before that point.',
-    a: 'Seeing what you may qualify for is a soft inquiry and does not affect your score. A hard inquiry happens only if you accept a plan, and the lender tells you before that point.' },
-  { q: 'What if my credit is not great?', text: 'Each lender uses its own criteria, so being declined by one does not mean being declined by all. Approval is the lender’s decision and cannot be promised. A smaller case or a larger down payment can also change what is possible.',
-    a: 'Each lender uses its own criteria, so a no from one is not a no from all three. Approval is the lender’s decision and nobody here can promise it. A smaller first phase or a larger down payment can also change what is possible, and the team will lay those out without pressure.' },
+  { q: 'How much do veneers cost in metro Atlanta?', text: `Signature Full Arch starts at ${formatUsd(SIGNATURE.startingAt)} for up to ten porcelain veneers on one arch, ${SIGNATURE.monthlyLine}. Full-Mouth Signature starts at ${formatUsd(FULL_MOUTH.startingAt)}. Both figures are pending an in-office exam.`,
+    a: `Signature Full Arch starts at ${formatUsd(SIGNATURE.startingAt)} for up to ten porcelain veneers on one arch, ${SIGNATURE.monthlyLine}. Full-Mouth Signature, for the upper and lower arches, starts at ${formatUsd(FULL_MOUTH.startingAt)}. Both are starting-at figures, confirmed after an in-office exam.` },
+  { q: 'Why publish a starting price?', text: 'Publishing the starting figure lets you decide whether porcelain veneers fit your life before you talk to anyone. The exam confirms the plan and the written number.',
+    a: 'Publishing the starting figure lets you decide whether porcelain veneers fit your life from your couch, at midnight, without talking to anyone. The in-office exam confirms the plan and the written number before anything begins.' },
+  { q: 'Will my quote change after the consultation?', text: 'The published figures are starting-at amounts. If your case needs other work first, it is identified at the exam, priced separately in writing, and explained before anything starts.',
+    a: 'The published figures are starting-at amounts, pending an in-office exam. If your case needs other work first, such as gum therapy or a filling, it is identified at the exam, priced separately in writing, and explained before anything starts.' },
+  { q: 'Can I pay monthly?', text: `Yes. A monthly payment option is available. Signature Full Arch is ${SIGNATURE.monthlyLine}. Full-Mouth Signature is ${FULL_MOUTH.monthlyLine}. You can see if you pre-qualify with no credit pull to check.`,
+    a: <>Yes. A monthly payment option is available, subject to approval. Signature Full Arch is {SIGNATURE.monthlyLine}. Full-Mouth Signature is {FULL_MOUTH.monthlyLine}. Checking won&apos;t affect your credit. <PrequalLink className="link" /></> },
+  { q: 'What is included?', text: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, and bite adjustments. The complimentary exam is the only free item advertised.',
+    a: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, and bite adjustments. The complimentary exam is the only free item advertised.' },
   { q: 'Does insurance cover veneers?', text: 'Dental insurance generally does not cover cosmetic veneers. Where part of a case is restorative, such as replacing failed work, we help you document it for any benefits you have.',
     a: 'Dental insurance generally does not cover cosmetic veneers. Where part of a case is restorative, correction work especially, we help you document it for any benefits you have.' },
   { q: 'Are cheaper veneers worth it?', text: 'Price differences usually come from material, lab work, and time spent on planning. Composite costs less and lasts fewer years. Very low prices can also mean no exam, no X-rays, or an unlicensed provider.',
@@ -41,7 +41,8 @@ export default function Pricing() {
       <JsonLd data={pageGraph({
         path: META.path, name: META.title, description: META.description,
         extra: [
-          service(META.path, 'Full-arch porcelain veneer smile design', 'Up to ten lab-fabricated porcelain veneers with consultation, photography, wax-up, trial temporaries, placement, and a written care plan.', { price: '8999', description: 'Full-arch smile design, up to ten porcelain veneers. Additional charges may be incurred for related services which may be required in individual cases.' }),
+          service(META.path, 'Signature Full Arch porcelain veneers', 'Up to ten lab-fabricated porcelain veneers on one arch, with a complimentary in-office exam and smile consultation, digital smile design, temporaries, placement, and bite adjustments.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
+          service(`${META.path}full-mouth`, 'Full-Mouth Signature porcelain veneers', 'Porcelain veneers on the upper and lower arches, with a complimentary in-office exam and smile consultation, digital smile design, temporaries, placement, and bite adjustments.', { price: String(FULL_MOUTH.startingAt), description: `Full-Mouth Signature, starting at ${formatUsd(FULL_MOUTH.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
           faq(QA.map((x) => [x.q, x.text])),
         ],
       })} />
@@ -49,23 +50,48 @@ export default function Pricing() {
         <div className="wrap grid">
           <div className="c-1-11">
             <h1>
-              <span className="rise"><span>Full-arch veneers, $8,999.</span></span>
-              <span className="rise"><span style={{ ['--d' as string]: '0.1s' }}><em>The price is the price.</em></span></span>
+              <span className="rise"><span>Porcelain veneers,</span></span>
+              <span className="rise"><span style={{ ['--d' as string]: '0.1s' }}><em>as low as about ${SIGNATURE.monthly}/month.</em></span></span>
             </h1>
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              A full-arch porcelain veneer smile design with Dr. Eric Ennuson, DDS, costs $8,999. Most cosmetic practices will not
-              tell you what veneers cost until you are in the chair. We publish it, it is the same on every page of this site, and
-              it is confirmed in writing before treatment begins.
+              Signature Full Arch starts at {formatUsd(SIGNATURE.startingAt)}, {SIGNATURE.monthlyLine}.
+              Full-Mouth Signature starts at {formatUsd(FULL_MOUTH.startingAt)}. Every figure is starting at, pending an in-office exam,
+              and confirmed in writing before treatment begins.
             </p>
+            <p style={{ marginTop: 18 }}><PrequalLink className="btn" /></p>
+            <p className="small" style={{ marginTop: 10 }}>Monthly payment option. Checking won&apos;t affect your credit. No credit pull to check.</p>
           </div>
         </div>
       </section>
 
       <section className="wrap" style={{ paddingBottom: 'var(--rhythm)' }}>
         <PaymentSlider />
-        <p className="fine" style={{ marginTop: 20 }}>Additional charges may be incurred for related services which may be required in individual cases. Any such services are identified at the examination and quoted in writing before treatment begins.</p>
+        <p className="fine" style={{ marginTop: 20 }}>{STARTING_NOTE}</p>
+      </section>
+
+      <section className="on-ink band">
+        <div className="wrap">
+          <div className="grid" style={{ marginBottom: 'clamp(28px, 4vw, 44px)' }}>
+            <div className="c-1-6"><h2>Two porcelain packages.</h2></div>
+            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Lab-made porcelain only. Monthly figures first, then the starting investment.</p></div>
+          </div>
+          <ol className="dec">
+            {PACKAGES.map((pkg, i) => (
+              <li key={pkg.id} className="dec-card">
+                <span className="dec-n">{String(i + 1).padStart(2, '0')}</span>
+                <h3>{pkg.name}</h3>
+                <p>{pkg.summary}. As low as about {formatUsd(pkg.monthly)}/month with an approved monthly payment option. Starting at {formatUsd(pkg.startingAt)}, pending an in-office exam. <PrequalLink className="link" /></p>
+              </li>
+            ))}
+            <li className="dec-card">
+              <span className="dec-n">03</span>
+              <h3>What getting started includes</h3>
+              <p>Complimentary in-office exam and smile consultation, digital planning, temporaries, placement, and bite adjustments. The exam is the only complimentary item.</p>
+            </li>
+          </ol>
+        </div>
       </section>
 
       <section className="bleed bleed-low">
@@ -74,7 +100,7 @@ export default function Pricing() {
         </div>
         <div className="wrap grid" style={{ padding: 'var(--rhythm-s) 0' }}>
           <div className="c-1-7">
-            <TextScrub className="statement" text="The number on this page is the number on the consent form. It is the same on every page of this site, and it is confirmed in writing before anyone touches a tooth." />
+            <TextScrub className="statement" text="The number on this page is a starting figure. After the exam, the number on the consent form is the number you approve, in writing, before anyone touches a tooth." />
           </div>
         </div>
       </section>
@@ -82,22 +108,20 @@ export default function Pricing() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-5">
-            <h2>What $8,999 includes.</h2>
-            <p className="lede" style={{ marginTop: 20 }}>Everything from the first photograph to the written care plan. Nothing added on placement day.</p>
+            <h2>What a Signature plan includes.</h2>
+            <p className="lede" style={{ marginTop: 20 }}>The dream is a smile designed for your face. The work around it is planned so you can see the result before porcelain is made.</p>
             <div style={{ marginTop: 'clamp(28px, 4vw, 48px)', maxWidth: 420 }}>
-              <Photo src="/photos/operatory-light.webp" alt="Dr. Ennuson adjusting the operatory light" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 33vw" />
+              <Photo src="/photos/operatory-light.webp" alt="Our doctor adjusting the operatory light" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 33vw" />
             </div>
           </div>
           <div className="c-6-13">
             <dl className="facts">
-              <div><dt>Planning</dt><dd>Personalized consultation, color-calibrated photography, facial analysis, shade selection in daylight</dd></div>
-              <div><dt>Design</dt><dd>Wax-up preview and trial temporaries, revised until you approve</dd></div>
-              <div><dt>Porcelain</dt><dd>Up to ten lab-fabricated veneers, specified layer by layer with the ceramist</dd></div>
-              <div><dt>Placement</dt><dd>Bonding, bite refinement, and a written care plan</dd></div>
-              <div><dt>Whitening</dt><dd>Complimentary professional whitening with qualifying full-arch plans</dd></div>
+              {INCLUSIONS.map((item) => (
+                <div key={item}><dt>Included</dt><dd>{item}</dd></div>
+              ))}
             </dl>
             <dl className="facts" style={{ marginTop: 40 }}>
-              <div><dt>Partial cases</dt><dd>One to eight veneers vary too much for one honest flat number. Quoted in writing at the consultation, before you decide anything.</dd></div>
+              <div><dt>Partial cases</dt><dd>Fewer than a full arch vary too much for one honest starting figure. Quoted in writing at the consultation, before you decide anything.</dd></div>
               <div><dt>Correction work</dt><dd>Quoted after X-rays and an exam, because what is salvageable decides the plan.</dd></div>
             </dl>
           </div>
@@ -108,7 +132,7 @@ export default function Pricing() {
         <div className="wrap">
           <div className="grid" style={{ marginBottom: 'clamp(28px, 4vw, 44px)' }}>
             <div className="c-1-6"><h2>What changes the cost of veneers.</h2></div>
-            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Full-arch is one flat number. For smaller and more complex cases, these are the four things a written quote is built from.</p></div>
+            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Signature packages have a published starting figure. For smaller and more complex cases, these are the four things a written quote is built from.</p></div>
           </div>
           <ol className="qs">
             <li className="qs-item"><span className="qs-n">01</span><h3 className="qs-q">How many teeth</h3><p className="qs-a">A smile shows six to ten upper teeth. Treating fewer costs less, but the veneers then have to match the natural teeth beside them exactly, which is its own kind of work.</p></li>
@@ -133,8 +157,8 @@ export default function Pricing() {
             </li>
             <li className="dec-card">
               <span className="dec-n">02</span>
-              <h3>Monthly, through a lender</h3>
-              <p>Cherry, Sunbit, and HFD are third-party lenders. Each sets its own terms and makes its own approval decision. Checking what you may qualify for is a soft inquiry. The example above shows one plan in full, including the total of payments.</p>
+              <h3>Monthly payment option</h3>
+              <p>An approved monthly payment option can make a Signature plan easier to start. Signature Full Arch is {SIGNATURE.monthlyLine}. Full-Mouth Signature is {FULL_MOUTH.monthlyLine}. <PrequalLink className="link" /> Checking won&apos;t affect your credit.</p>
             </li>
             <li className="dec-card">
               <span className="dec-n">03</span>
@@ -142,7 +166,7 @@ export default function Pricing() {
               <p>Cosmetic veneers are generally not covered. Restorative parts of a case sometimes are, and we help you document them. Ask your plan administrator whether health savings funds apply to your situation.</p>
             </li>
           </ol>
-          <p className="fine" style={{ marginTop: 32 }}>Monthly payment options are provided by third-party lenders and is subject to credit approval. Payment figures on this site are representative examples, not offers of credit. Your rate, term, and payment are set by the lender.</p>
+          <p className="fine" style={{ marginTop: 32 }}>Monthly payment figures on this site are examples of an approved monthly payment option. Your term and payment are confirmed when the option is approved. Starting-at prices are pending an in-office exam.</p>
         </div>
       </section>
 
@@ -157,6 +181,7 @@ export default function Pricing() {
           <Qa items={QA} />
           <div className="btn-row" style={{ marginTop: 36 }}>
             <Link className="btn solid" href="/consultation/">Get your written number</Link>
+            <PrequalLink />
             <Link className="btn" href="/veneers/">How porcelain veneers work</Link>
           </div>
         </div>

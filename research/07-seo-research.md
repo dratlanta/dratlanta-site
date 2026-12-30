@@ -33,7 +33,7 @@ Three research tracks (keywords and competitors, technical/schema/local, AI sear
 ## 3. What changed
 
 **Foundation**
-- `lib/site.ts`: one source for name, address (now with Suite 204, per brushdentistry.org), phone, email, URLs. `pageMeta()` gives every page an absolute title, description, canonical, Open Graph, and Twitter card.
+- `lib/site.ts`: one source for name, city, email, and URLs. `pageMeta()` gives every page an absolute title, description, canonical, Open Graph, and Twitter card.
 - Canonical host set to `https://www.dratlanta.org` (the apex already 301s to www).
 - `app/sitemap.ts`, `app/robots.ts` (both `force-static`; verified present in the export), favicon, app icons, web manifest, a 1200×630 share image, a real 404 page.
 - `vercel.json` and `public/_redirects`: 301 map for the old URLs that changed.
@@ -41,7 +41,7 @@ Three research tracks (keywords and competitors, technical/schema/local, AI sear
 
 **Structured data** (`lib/schema.ts`)
 - Site graph: WebSite, Dentist (address, geo, areaServed, services, price), Person (DDS, alumniOf, license credential), and the host practice, cross-referenced by `@id`.
-- Page nodes: MedicalWebPage, ProfilePage, CollectionPage with ImageObject credits, Service with the $8,999 Offer, FAQPage.
+- Page nodes: MedicalWebPage, ProfilePage, CollectionPage with ImageObject credits, Service with the the former full-arch price Offer, FAQPage.
 - Deliberately absent: Review/AggregateRating (ineligible on your own business and a policy risk; the live site declares a 5.0/500 rating that should go), opening hours and license number (not confirmed), breadcrumbs (desktop-only, and no visible trail to match).
 - FAQ rich results were retired by Google on 7 May 2026. The markup is kept because it is harmless and other engines read it, but nothing is expected from it.
 
@@ -75,7 +75,7 @@ Three research tracks (keywords and competitors, technical/schema/local, AI sear
 |---|---|---|
 | / | veneers atlanta, smile makeover atlanta | Veneers & Smile Makeovers in Metro Atlanta \| Dr. Atlanta |
 | /veneers/ | porcelain veneers atlanta | Porcelain Veneers in Metro Atlanta \| Dr. Eric Ennuson, DDS |
-| /pricing/ | veneers cost atlanta | Veneer Cost in Metro Atlanta: $8,999 Full Arch \| Dr. Atlanta |
+| /pricing/ | veneers cost atlanta | Veneer Cost in Metro Atlanta: the former full-arch price Full Arch \| Dr. Atlanta |
 | /results/ | veneers before and after atlanta | Veneers Before and After, Metro Atlanta \| Dr. Atlanta |
 | /smile-design/ | veneer shade for skin tone | Veneer Shade Guide: Match Your Skin Tone \| Dr. Atlanta |
 | /consultation/ | veneer consultation atlanta | Book a Veneer Consultation in Metro Atlanta \| Dr. Atlanta |
@@ -118,11 +118,11 @@ Caveats: "before" used Lighthouse's simulated throttling and "after" used applie
 
 ## 8. What only the owner can do (ranked)
 
-1. **Resolve the identity conflict first.** A directory lists Dr. Ennuson at MINT Dentistry Midtown (1010 W Peachtree, (404) 903-2006) and his NPI points there; CareCredit lists that same phone number for BRUSH Dentistry. Until name, address, and phone agree everywhere, every other local signal is diluted.
-2. **Google Business Profile.** Per Google's guidelines a practitioner inside a branded practice is named "BRUSH Dentistry: Dr. Eric Ennuson" (sole public-facing practitioner) or just his name (multi-dentist practice). "Dr. Atlanta Cosmetic Dentistry" as the profile name risks suspension unless it is on the signage. Category "Cosmetic dentist" or "Dentist", services, photos, booking link to `/consultation/`.
-3. **BRUSH Dentistry's own site has a "#1 Veneers in Lawrenceville, GA" page.** The host practice is competing for the same local query. Agree who targets what, and ask them to list Dr. Ennuson on their site with a link.
+1. **Resolve the identity conflict first.** A directory lists Dr. Ennuson at MINT Dentistry Midtown (1010 W Peachtree, (404) 903-2006) and his NPI points there; CareCredit lists that same phone number for the Lawrenceville practice. Until name, address, and phone agree everywhere, every other local signal is diluted.
+2. **Google Business Profile.** Per Google's guidelines a practitioner inside a branded practice is named "the Lawrenceville practice: Dr. Eric Ennuson" (sole public-facing practitioner) or just his name (multi-dentist practice). "Dr. Atlanta Cosmetic Dentistry" as the profile name risks suspension unless it is on the signage. Category "Cosmetic dentist" or "Dentist", services, photos, booking link to `/consultation/`.
+3. **the Lawrenceville practice's own site has a "#1 Veneers in Lawrenceville, GA" page.** The host practice is competing for the same local query. Agree who targets what, and ask them to list Dr. Ennuson on their site with a link.
 4. **Reviews.** Ask every patient with a plain link; no incentives, no gating (Google policy and the FTC rule).
-5. **Listings with identical name, address, phone:** Yelp (the BRUSH listing is unclaimed), Apple Business Connect, Bing Places, Healthgrades, Zocdoc. Then update the NPI record.
+5. **Listings with identical name, address, phone:** Yelp (the host-practice listing is unclaimed), Apple Business Connect, Bing Places, Healthgrades, Zocdoc. Then update the NPI record.
 6. **Confirm the Instagram handle** (`dr.atlanta` on the page, `dratlanta` in the old schema).
 7. **Search Console and Bing Webmaster Tools**: verify www, submit the sitemap, watch the generative-AI report. Add "ChatGPT / AI" to the "how did you hear about us" question.
 8. **Earned mentions.** Local press on the veneer-tech story, the USC alumni profile, dental society listings.

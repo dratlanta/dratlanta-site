@@ -26,11 +26,11 @@ export default function PageNote({ sources = [], results = false }: { sources?: 
         <div>
           <h2 className="pnote-h">About this page</h2>
           <p>
-            Treatment described here is provided by <Link className="link" href="/about/">{SITE.doctor}</Link>, a graduate of the {SITE.school},
-            licensed by the Georgia Board of Dentistry and practicing at {SITE.practice} in {SITE.city}, Georgia.
+            Treatment described here is provided by <Link className="link" href="/about/">our doctor</Link>, a graduate of the {SITE.school},
+            licensed by the Georgia Board of Dentistry and seeing patients in {SITE.city}, Georgia.
             {' '}<a className="link" href={SITE.licenseLookup} target="_blank" rel="noopener">Verify the license</a>.
           </p>
-          {reviewed && <p>Clinically reviewed by Eric Ennuson, DDS, on {reviewed}.</p>}
+          {reviewed && <p>Clinically reviewed by our doctor on {reviewed}.</p>}
           <p>
             This is general information, not a diagnosis. A treatment plan requires an examination.
             {results ? ' Photographs show patients of this practice, shared with their consent. Individual results vary.' : ''}

@@ -1,11 +1,11 @@
 const shots = [
-  { src: '/photos/reception.webp', cap: 'Reception', alt: 'Dr. Eric Ennuson at the reception desk of the Lawrenceville practice' },
-  { src: '/photos/treatment-room.webp', cap: 'Treatment room', alt: 'Dr. Ennuson and an assistant treating a patient in the treatment room' },
+  { src: '/photos/reception.webp', cap: 'Reception', alt: 'Our doctor at the reception desk of the Lawrenceville practice' },
+  { src: '/photos/treatment-room.webp', cap: 'Treatment room', alt: 'Our doctor and an assistant treating a patient in the treatment room' },
   { src: '/photos/loupes-macro.webp', cap: 'Magnification', alt: 'Close-up of dental magnification loupes with the headlight on' },
-  { src: '/photos/operatory-light.webp', cap: 'Operatory', alt: 'Dr. Ennuson beside the operatory light' },
-  { src: '/photos/glasses.webp', cap: 'Dr. Ennuson', alt: 'Dr. Eric Ennuson, DDS, smiling' },
-  { src: '/photos/consult-screen.webp', cap: 'Consultation', alt: 'Dr. Ennuson reviewing images on screen with a patient during a consultation' },
-  { src: '/photos/loupes-face.webp', cap: 'Loupes', alt: 'Dr. Ennuson wearing magnification loupes and a mask' },
+  { src: '/photos/operatory-light.webp', cap: 'Operatory', alt: 'Our doctor beside the operatory light' },
+  { src: '/photos/glasses.webp', cap: 'Our doctor', alt: 'Our doctor smiling' },
+  { src: '/photos/consult-screen.webp', cap: 'Consultation', alt: 'Our doctor reviewing images on screen with a patient during a consultation' },
+  { src: '/photos/loupes-face.webp', cap: 'Loupes', alt: 'Our doctor wearing magnification loupes and a mask' },
 ];
 
 /** The practice, drifting past. Pauses when you hover. */

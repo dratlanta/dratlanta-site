@@ -22,7 +22,7 @@ export default function NotFound() {
           <li><Link href="/pricing/">Pricing and monthly payment options</Link><span>The published number and what it includes</span></li>
           <li><Link href="/results/">Before and after</Link><span>Real patients of the practice</span></li>
           <li><Link href="/consultation/">Get a 24-hour quote</Link><span>A photo estimate within 24 hours</span></li>
-          <li><Link href="/contact/">Contact and directions</Link><span>Address, email, and how to reach us</span></li>
+          <li><Link href="/contact/">Contact</Link><span>Lawrenceville, Georgia, email, and how to reach us</span></li>
         </ul>
       </div>
     </section>

@@ -3,8 +3,8 @@ import Photo from '@/components/Photo';
 import { SITE, pageMeta } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: 'Contact and Directions | Dr. Atlanta, Lawrenceville GA',
-  description: 'Dr. Eric Ennuson, DDS, sees veneer patients at BRUSH Dentistry, 1475 Buford Dr, Lawrenceville, GA 30043. Submit your photos for a preliminary estimate within 24 hours.',
+  title: 'Contact | Dr. Atlanta, Lawrenceville GA',
+  description: 'Dr. Atlanta sees veneer patients in Lawrenceville, Georgia. Submit your photos for a preliminary estimate within 24 hours.',
   path: '/contact/',
   image: '/og/lawrenceville.jpg',
 });
@@ -18,14 +18,14 @@ export default function Contact() {
         <div className="wrap grid">
           <div className="c-1-11">
             <h1>
-              <span className="rise"><span>A real address.</span></span>
-              <span className="rise"><span style={{ ['--d' as string]: '0.1s' }}><em>One you can walk into.</em></span></span>
+              <span className="rise"><span>Lawrenceville, Georgia.</span></span>
+              <span className="rise"><span style={{ ['--d' as string]: '0.1s' }}><em>A practice you can visit.</em></span></span>
             </h1>
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              {SITE.doctor}, sees veneer and smile makeover patients at {SITE.practice} in {SITE.city}, Georgia, serving metro Atlanta
-              and {SITE.county}.
+              Dr. Atlanta sees veneer and smile makeover patients in {SITE.city}, Georgia, serving metro Atlanta
+              and {SITE.county}. We work with patients who can visit in Lawrenceville, Georgia.
             </p>
           </div>
         </div>
@@ -33,17 +33,16 @@ export default function Contact() {
 
       <section className="wrap grid" style={{ paddingBottom: 'var(--rhythm)' }}>
         <div className="c-1-6">
-          <Photo src="/photos/brush-sign.webp" alt="Dr. Eric Ennuson in front of the BRUSH Dentistry sign at 1475 Buford Dr, Lawrenceville" width={1024} height={1535} ratio="4 / 5" position="50% 35%" />
+          <Photo src="/photos/reception.webp" alt="The reception area in Lawrenceville, Georgia" width={1024} height={1535} ratio="4 / 5" position="50% 35%" />
         </div>
         <div className="c-7-13" style={{ alignSelf: 'center' }}>
           <dl className="facts">
             <div>
-              <dt>Address</dt>
+              <dt>Location</dt>
               <dd>
                 <address style={{ fontStyle: 'normal' }}>
-                  {SITE.name}<br />at {SITE.practice}<br />{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.postal}
+                  {SITE.name}<br />Lawrenceville, Georgia
                 </address>
-                <a className="link" href={SITE.mapsUrl} target="_blank" rel="noopener" style={{ display: 'inline-block', marginTop: 10 }}>Get directions</a>
               </dd>
             </div>
             <div><dt>Get started</dt><dd><a className="link" href="/consultation/#book">Get a 24-hour quote</a></dd></div>
@@ -64,7 +63,7 @@ export default function Contact() {
           </div>
           <div className="c-6-13">
             <p className="lede">
-              The practice is on Buford Drive in Lawrenceville, in the middle of Gwinnett County. Patients drive in from across the
+              The practice is in Lawrenceville, Georgia, in Gwinnett County. Patients drive in from across the
               northeast side of metro Atlanta and beyond for veneer and correction work.
             </p>
             <ul className="areas">
@@ -92,12 +91,12 @@ export default function Contact() {
               <p className="a">No referral. If you have X-rays from the last year, bring them or have your dentist send them; otherwise they are taken at the visit.</p>
             </details>
             <details>
-              <summary>Can I verify Dr. Ennuson&rsquo;s license?</summary>
+              <summary>Can I verify our doctor&rsquo;s license?</summary>
               <p className="a">You should, for him and for anyone else offering veneers. The Georgia Board of Dentistry runs a public license lookup. <Link className="link" href="/why-licensed/">Why the license matters</Link>.</p>
             </details>
             <details>
               <summary>What will it cost?</summary>
-              <p className="a">A full-arch smile design is $8,999, published on the <Link className="link" href="/pricing/">pricing page</Link>. Smaller cases are quoted in writing at the consultation.</p>
+              <p className="a">Signature Full Arch starts at the figure published on the <Link className="link" href="/pricing/">pricing page</Link>, with a monthly payment option. Smaller cases are quoted in writing at the consultation. All figures are pending an in-office exam.</p>
             </details>
           </div>
         </div>

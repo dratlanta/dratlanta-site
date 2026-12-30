@@ -20,14 +20,14 @@ Build a complete brand kit for **Dr. Atlanta Cosmetic Dentistry**, the practice 
 - Plain, confident, specific. Short declarative sentences. Prices and facts stated outright.
 - **No superlatives or comparatives** anywhere — not "best", "#1", "top", "premier", "elite", "painless", "specialist" (Georgia Board of Dentistry advertising rule 150-10-.01(6)). Safe phrasing: "smile design for metro Atlanta", "designed for your face, not from a template", "a licensed dentist, not a veneer tech".
 - **Never** use "melanin-rich" or lead with skin tone. The shade story is "matched to you, not a chart" and "white is not one color".
-- Price language: "Full-arch smile design, $8,999 — published, confirmed in writing before treatment." Any monthly figure must sit with its terms: "36 payments at 0% APR, $0 down, on the $8,999 full arch. Representative example; subject to credit approval. Financing through Cherry, Sunbit, and HFD."
-- Location: say "metro Atlanta" up front; the street address (at BRUSH Dentistry, 1475 Buford Dr, Suite 204, Lawrenceville, GA 30043) belongs only in footers, cards and contact blocks. Phone (404) 383-4574. Evening and weekend consultations.
+- Price language: "Full-arch smile design, the former full-arch price — published, confirmed in writing before treatment." Any monthly figure must sit with its terms: "36 payments at 0% APR, $0 down, on the the former full-arch price full arch. Representative example; subject to credit approval. Financing through Cherry, Sunbit, and HFD."
+- Location: say "metro Atlanta" up front; the street address (at the Lawrenceville practice, Lawrenceville, Georgia, Lawrenceville, GA ) belongs only in footers, cards and contact blocks. Phone (404) 383-4574. Evening and weekend consultations.
 
 ## Deliverables
 
 1. **Brand guidelines (PDF, ~16–24 pages):** mark construction, clear space and minimum sizes for wordmark and monogram; the two colour modes (on porcelain, on ink); misuse examples; palette with hex/RGB/CMYK/Pantone-nearest; type system with the scale above; photography direction with the attached frames as the reference; voice with the do/don't phrasing above; a page on the gold-as-punctuation rule.
 2. **Logo files:** SVG and PDF of the wordmark (with and without descriptor) and the monogram, each in ink, porcelain and one-colour black; PNG at 1×/2×/4×; favicon set; app icon 1024 on ink.
-3. **Stationery:** business card (front: wordmark on porcelain; back: ink with the monogram), letterhead, appointment card, folder cover, and a treatment-plan / written-price template that carries the "$8,999, confirmed in writing" line.
+3. **Stationery:** business card (front: wordmark on porcelain; back: ink with the monogram), letterhead, appointment card, folder cover, and a treatment-plan / written-price template that carries the "the former full-arch price, confirmed in writing" line.
 4. **Social templates (Instagram post, story, reel cover; Facebook cover; LinkedIn banner; Google Business Profile cover):** a before/after case template with the real-patient attribution line ("Porcelain veneers by Dr. Eric Ennuson, DDS"), a statement-headline template, a price template that includes the Reg Z line, and a doctor-portrait template. Keep gold under 2%.
 5. **Email signature** (HTML and image fallback) and a one-page PDF consultation handout.
 6. **Environmental:** reception signage lockup, window decal (monogram), scrub/uniform embroidery spec (monogram in gold thread on burgundy and on ink), and a presentation/consult-screen slide master in porcelain and ink.

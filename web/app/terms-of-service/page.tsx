@@ -32,13 +32,13 @@ export default function Terms() {
         <p>Use this site lawfully. Its content is general information and is not medical or dental advice. A diagnosis and treatment plan require an examination by a licensed dentist.</p>
 
         <h2>Results, pricing, and monthly payment options</h2>
-        <p>Photographs show real patients of the practice and are shared with their consent. Individual results vary, and no outcome is guaranteed. Published prices are confirmed in writing before treatment begins. Monthly payment options are offered by third-party lenders and is subject to credit approval; payment figures on this site are examples, not offers of credit.</p>
+        <p>Photographs show real patients of the practice and are shared with their consent. Individual results vary, and no outcome is guaranteed. Published prices are starting-at figures, confirmed in writing after an in-office exam. Monthly payment figures on this site are examples of an approved monthly payment option.</p>
 
         <h2>Changes</h2>
         <p>We may update these terms and will revise the date above when we do. Continued use of the site means you accept the current terms.</p>
 
         <h2>Contact</h2>
-        <p>{SITE.legalName}<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+        <p>{SITE.name}<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
       </section>
     </>
   );

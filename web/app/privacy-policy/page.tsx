@@ -17,7 +17,7 @@ export default function Privacy() {
         </div>
       </section>
       <section className="wrap prose" style={{ paddingBottom: 'var(--rhythm)' }}>
-        <p>This policy explains what {SITE.legalName} (&ldquo;Dr. Atlanta Cosmetic Dentistry&rdquo;, &ldquo;we&rdquo;) collects through this website, how it is used, and the choices you have.</p>
+        <p>This policy explains what {SITE.name} (&ldquo;Dr. Atlanta&rdquo;, &ldquo;we&rdquo;) collects through this website, how it is used, and the choices you have.</p>
 
         <h2>What we collect</h2>
         <ul>
@@ -56,7 +56,7 @@ export default function Privacy() {
         <p>We may update this policy and will revise the date above when we do.</p>
 
         <h2>Contact</h2>
-        <p>{SITE.legalName}<br />at {SITE.practice}, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+        <p>{SITE.name}<br />Lawrenceville, Georgia<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         <p>See also our <Link className="link" href="/terms-of-service/">Terms of Service</Link>.</p>
       </section>
     </>

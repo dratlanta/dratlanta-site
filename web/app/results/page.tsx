@@ -8,7 +8,7 @@ import { pageGraph } from '@/lib/schema';
 
 const META = {
   title: 'Veneers Before and After, Metro Atlanta | Dr. Atlanta',
-  description: 'Porcelain veneer and smile makeover before-and-after photos of real patients of Dr. Eric Ennuson, DDS. No models, no filters. Individual results vary.',
+  description: 'Porcelain veneer and smile makeover before-and-after photos of real patients of Dr. Atlanta. No models, no filters. Individual results vary.',
   path: '/results/',
   image: '/og/results.jpg',
 };
@@ -22,6 +22,7 @@ const cases = [
   { id: 'dov', name: 'Dov G.', treatment: 'Porcelain veneers', ratio: '2 / 1' },
   { id: 'case05', name: 'Smile makeover', treatment: 'Porcelain veneers', ratio: '3 / 2' },
   { id: 'case06', name: 'Full-face transformation', treatment: 'Smile makeover', ratio: '1 / 1' },
+  { id: 'case07', name: 'Smile Transformation', treatment: 'Smile Transformation', ratio: '4 / 5', alt: 'Smile Transformation before and after' },
 ];
 
 export default function Results() {
@@ -32,7 +33,7 @@ export default function Results() {
         extra: cases.flatMap((c) => (['before', 'after'] as const).map((k) => ({
           '@type': 'ImageObject',
           contentUrl: `${SITE.url}/photos/cases/${c.id}-${k}.webp`,
-          caption: `${c.name}, ${k} ${c.treatment.toLowerCase()} by Dr. Eric Ennuson, DDS`,
+          caption: c.id === 'case07' ? `Smile Transformation, ${k}` : `${c.name}, ${k} ${c.treatment.toLowerCase()} by Dr. Atlanta`,
           creditText: SITE.name,
           creator: { '@id': `${SITE.url}/#dentist` },
           copyrightNotice: `© ${SITE.name}`,
@@ -48,7 +49,7 @@ export default function Results() {
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              These are porcelain veneer and smile makeover cases by Dr. Eric Ennuson, DDS. Every person here is a patient of this
+              These are porcelain veneer and smile makeover cases by Dr. Atlanta. Every person here is a patient of this
               practice. Scroll and each after reveals itself; drag the line to look as closely as you like. Judge anyone&apos;s work
               this way, including ours.
             </p>
@@ -63,14 +64,14 @@ export default function Results() {
               <CompareSlider
                 before={`/photos/cases/${c.id}-before.webp`}
                 after={`/photos/cases/${c.id}-after.webp`}
-                alt={`${c.name}, ${c.treatment.toLowerCase()} by Dr. Eric Ennuson`}
+                alt={c.alt ?? `${c.name}, ${c.treatment.toLowerCase()}`}
                 ratio={c.ratio}
               />
             </div>
             <div className={`row1 ${i % 2 === 0 ? 'c-9-13' : 'c-1-4'}`} style={{ alignSelf: 'center' }}>
               <p className="kicker">Case {String(i + 1).padStart(2, '0')}</p>
               <h2 style={{ fontSize: 'clamp(1.7rem, 3.2vw, 2.6rem)', marginTop: 8 }}>{c.name}</h2>
-              <p style={{ marginTop: 12, color: 'var(--text-2)' }}>{c.treatment} by Dr. Eric Ennuson, DDS.</p>
+              <p style={{ marginTop: 12, color: 'var(--text-2)' }}>{c.treatment} by Dr. Atlanta.</p>
             </div>
           </article>
         ))}
@@ -96,7 +97,7 @@ export default function Results() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/loupes-macro.webp" alt="Dr. Ennuson's magnification loupes and headlight" width={1024} height={626} ratio="4 / 5" position="50% 50%" sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/loupes-macro.webp" alt="Our doctor's magnification loupes and headlight" width={1024} height={626} ratio="4 / 5" position="50% 50%" sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13" style={{ alignSelf: 'center' }}>
             <h2>How we photograph cases.</h2>

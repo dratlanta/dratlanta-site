@@ -12,9 +12,9 @@ Accredited-quality veneers at an honest, published price — from a named, licen
 | `/smile-design` | Shade & smile design for melanin-rich skin — undertone-based shade selection, the wedge page | Shade/smile design |
 | `/why-licensed` | Licensed-correction content: what a DDS license means, red flags, fixing botched work — post-scandal differentiation | Licensed correction |
 | `/results` | Gallery as case studies: labeled (procedure, # veneers, timeline, months post), consistent standards, "no models, no filters" pledge | — |
-| `/pricing` | ONE financing story: $8,999 full arch, payment table, Reg Z-safe representative example, Cherry/Sunbit/HFD | — |
+| `/pricing` | ONE financing story: the former full-arch price full arch, payment table, Reg Z-safe representative example, Cherry/Sunbit/HFD | — |
 | `/consultation` | "What to expect" (60 min, trial smile, "what if I hate it") + booking form — the conversion page | — |
-| `/about` | Dr. Ennuson: bio, credentials, philosophy, BRUSH location, mentorship/Discord community | Behind-the-practice |
+| `/about` | Dr. Ennuson: bio, credentials, philosophy, Lawrenceville location, mentorship/Discord community | Behind-the-practice |
 
 Nav: Veneers · Smile Design · Results · Pricing · About — CTA button "Book a consult". Footer: full NAP (flagged pending confirmation), hours, real social links only, license line.
 Conversion path: every page → sticky mobile bar (Call / Book) → /consultation → GoHighLevel form or tel:. Two taps from anywhere.

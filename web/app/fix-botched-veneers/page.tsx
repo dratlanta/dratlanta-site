@@ -4,8 +4,9 @@ import TextScrub from '@/components/TextScrub';
 import JsonLd from '@/components/JsonLd';
 import Qa, { type QaItem } from '@/components/Qa';
 import PageNote, { SOURCES } from '@/components/PageNote';
-import { SITE, pageMeta } from '@/lib/site';
+import { pageMeta } from '@/lib/site';
 import { pageGraph, service, faq } from '@/lib/schema';
+import { SIGNATURE, formatUsd } from '@/lib/packages';
 
 const META = {
   title: 'Fix Botched Veneers in Metro Atlanta | Dr. Atlanta',
@@ -27,8 +28,8 @@ const signs: [string, string][] = [
 const QA: QaItem[] = [
   { q: 'Can botched veneers be fixed?', text: 'Usually, yes. What is possible depends on how much healthy tooth is left underneath, which only an exam and X-rays can show. Options range from adjusting and re-bonding to replacing veneers or, where teeth were heavily cut down, crowns.',
     a: 'Usually, yes. What is possible depends on how much healthy tooth is left underneath, and only an exam and X-rays can show that. The options run from adjusting and re-bonding, to replacing the veneers, to crowns where teeth were cut down heavily.' },
-  { q: 'How much does it cost to fix bad veneers?', text: 'Correction is quoted after X-rays and an exam, because the plan depends on what is salvageable. You get the full price in writing before anything starts. First-time full-arch veneers are $8,999 for reference.',
-    a: <>It is quoted after X-rays and an exam, because what is salvageable decides the plan. You get the full price in writing before anything starts. For reference, a first-time full-arch case is <Link className="link" href="/pricing/">$8,999</Link>; corrections can be less or more than that.</> },
+  { q: 'How much does it cost to fix bad veneers?', text: `Correction is quoted after X-rays and an exam, because the plan depends on what is salvageable. You get the full price in writing before anything starts. First-time Signature Full Arch starts at ${formatUsd(SIGNATURE.startingAt)} for reference.`,
+    a: <>It is quoted after X-rays and an exam, because what is salvageable decides the plan. You get the full price in writing before anything starts. For reference, a first-time Signature Full Arch starts at <Link className="link" href="/pricing/">{formatUsd(SIGNATURE.startingAt)}</Link>; corrections can be less or more than that.</> },
   { q: 'My veneers were done abroad. Can you work on them?', text: 'Yes. Work done in Turkey, Mexico, Colombia, or elsewhere is evaluated the same way as any other. Bring any records you have. Teeth filed down to pegs were prepared for crowns, which limits the options, but the first step is still an exam.',
     a: 'Yes. Work done in Turkey, Mexico, Colombia, or anywhere else is evaluated the same way. Bring whatever records you have. Teeth filed down to pegs were prepared for crowns, not veneers, and that narrows the options, but the first step is the same exam.' },
   { q: 'A veneer tech did mine. Will I be judged?', text: 'No. You will get X-rays, an honest read on what is salvageable, and a written plan with a price. Nobody here is going to lecture you.',
@@ -62,7 +63,7 @@ export default function FixBotchedVeneers() {
           <div className="c-1-7 fade-in">
             <p className="lede">
               Veneers that hurt, fall off, look bulky, or were placed by someone without a license can usually be corrected.
-              {' '}{SITE.doctor}, repairs and replaces veneer work for patients across metro Atlanta, including work done by veneer techs
+              {' '}Dr. Atlanta repairs and replaces veneer work for patients across metro Atlanta, including work done by veneer techs
               and work done abroad. The first visit is an exam, X-rays, and an honest read on what can be saved.
             </p>
             <div className="btn-row" style={{ marginTop: 28 }}>
@@ -90,7 +91,7 @@ export default function FixBotchedVeneers() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-5">
-            <Photo src="/photos/chairside.webp" alt="Dr. Ennuson in loupes treating a patient chairside" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 40vw" />
+            <Photo src="/photos/chairside.webp" alt="Our doctor in loupes treating a patient chairside" width={1024} height={1535} ratio="4 / 5" position="50% 30%" sizes="(max-width: 960px) 100vw, 40vw" />
           </div>
           <div className="c-6-13" style={{ alignSelf: 'center' }}>
             <h2 style={{ marginBottom: 'clamp(28px, 4vw, 48px)' }}>How veneer correction works.</h2>

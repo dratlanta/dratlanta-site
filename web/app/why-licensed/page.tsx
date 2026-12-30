@@ -54,7 +54,7 @@ export default function WhyLicensed() {
       <section className="on-ink band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/chairside.webp" alt="Dr. Ennuson in gown, gloves, and loupes treating a patient" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/chairside.webp" alt="Our doctor in gown, gloves, and loupes treating a patient" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13">
             <h2 style={{ marginBottom: 'clamp(28px, 4vw, 48px)' }}>Veneers are a medical procedure.</h2>
@@ -90,7 +90,7 @@ export default function WhyLicensed() {
               ['Is this porcelain from a dental lab, or composite applied in one sitting?', 'They are different materials with different lifespans. You should know which you are buying.'],
               ['If something fails in a year, who fixes it, under what coverage?', 'A licensed practice carries malpractice coverage and answers to a board.'],
               ['Can I see full cases, before and after in the same light?', 'Afters alone, in better light, prove nothing.'],
-              ['Where exactly is your practice?', 'A real practice has a fixed address you can walk into. Pop-ups and hotel-room appointments are the biggest red flag there is.'],
+              ['Where exactly is your practice?', 'A real practice is in a fixed city you can visit. Pop-ups and hotel-room appointments are the biggest red flag there is.'],
             ].map(([q, note], i) => (
               <li key={q} className="qs-item">
                 <span className="qs-n">{String(i + 1).padStart(2, '0')}</span>
@@ -108,7 +108,7 @@ export default function WhyLicensed() {
         </div>
         <div className="wrap grid" style={{ padding: 'var(--rhythm-s) 0' }}>
           <div className="c-1-8">
-            <TextScrub className="statement" text="A meaningful part of Dr. Ennuson’s caseload is correcting veneer work done cheaply, quickly, or outside a license, here and overseas. If that is you, you will not get a lecture." />
+            <TextScrub className="statement" text="A meaningful part of our doctor’s caseload is correcting veneer work done cheaply, quickly, or outside a license, here and overseas. If that is you, you will not get a lecture." />
           </div>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function WhyLicensed() {
           <div className="c-1-5"><h2>If it already went wrong.</h2></div>
           <div className="c-6-13">
             <p className="lede">
-              A meaningful part of Dr. Ennuson's caseload is correcting veneer work done cheaply, quickly, or outside a license — here and
+              A meaningful part of our doctor's caseload is correcting veneer work done cheaply, quickly, or outside a license — here and
               overseas. If that is you, you will not get a lecture. You will get X-rays, an honest read on what is salvageable, and a written
               plan with a real price.
             </p>
