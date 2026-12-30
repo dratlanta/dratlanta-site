@@ -7,14 +7,15 @@
  * Do not publish a guarantee until it is confirmed.
  */
 
+/** Owner-supplied Invisalign pre-qualification link. Swap here if the program URL changes. */
+export const HFD_PREQUAL_URL = 'https://prequal.gohfd.com/dentalemergencycenter?programCode=CUS-ALIGN-INV-PRM-03';
+
 export const INCLUSIONS = [
   'Complimentary in-office exam and smile consultation',
   'Digital smile design and planning',
   'Temporaries',
   'Porcelain veneer placement',
   'Bite adjustments',
-  'Complimentary custom night guard',
-  'Complimentary cleaning as part of getting started (pending exam)',
 ] as const;
 
 export type PackageId = 'signature-full-arch' | 'full-mouth-signature';

@@ -74,7 +74,7 @@ export default function Veneers() {
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
               A porcelain veneer is a thin ceramic shell, made in a dental lab and bonded to the front of a tooth to change its
-              color, shape, or size. Dr. Atlanta places them for patients across metro Atlanta from our Lawrenceville office.
+              color, shape, or size. Dr. Atlanta places them for patients across metro Atlanta from Lawrenceville, Georgia.
               Our doctor removes only what the porcelain needs to fit and last, and you approve the design before anything
               permanent happens.
             </p>

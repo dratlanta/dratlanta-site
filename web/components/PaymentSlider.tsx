@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { NumberTicker } from '@/components/ui/number-ticker';
 import { SIGNATURE, formatUsd } from '@/lib/packages';
+import PrequalLink from '@/components/PrequalLink';
 import styles from './PaymentSlider.module.css';
 
 const PRICE = SIGNATURE.startingAt;
@@ -83,8 +84,10 @@ export default function PaymentSlider({ dark = false }: { dark?: boolean }) {
 
         <div className={styles.foot}>
           <Link className={`btn solid ${styles.go}`} href="/consultation/">Get your written number</Link>
+          <PrequalLink />
           <p className={styles.disc}>
             {SIGNATURE.monthlyLine}. Starting at {formatUsd(PRICE)}, pending an in-office exam.
+            Checking whether you pre-qualify uses no credit pull and won&apos;t affect your credit.
             Figures are examples of a monthly payment option, not a promise of approval.
           </p>
         </div>

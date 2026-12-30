@@ -56,7 +56,7 @@ const items: { href: string; label: string; peek: Peek }[] = [
       title: 'USC Herman Ostrow. Licensed in Georgia.',
       body: 'Photography-led planning, conservative by conviction, and a written price before anything is permanent.',
       img: '/photos/ennuson-hallway.webp',
-      links: [{ href: '/about/', label: 'About the doctor' }, { href: '/why-licensed/', label: 'Licensed dentist vs. veneer tech' }, { href: '/contact/', label: 'Contact and directions' }],
+      links: [{ href: '/about/', label: 'About the doctor' }, { href: '/why-licensed/', label: 'Licensed dentist vs. veneer tech' }, { href: '/contact/', label: 'Contact' }],
     },
   },
 ];
@@ -225,7 +225,7 @@ export default function Header() {
             <div className="menu-more">
               <Link href="/fix-botched-veneers/">Fixing botched veneers</Link>
               <Link href="/why-licensed/">Licensed dentist vs. veneer tech</Link>
-              <Link href="/contact/">Contact and directions</Link>
+              <Link href="/contact/">Contact</Link>
             </div>
             <a className="link" href="/consultation/#book">Get a 24-hour quote</a>
             <span className="small">Photo estimates within 24 hours · Serving metro Atlanta</span>

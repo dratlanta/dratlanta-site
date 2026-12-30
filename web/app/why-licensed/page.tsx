@@ -90,7 +90,7 @@ export default function WhyLicensed() {
               ['Is this porcelain from a dental lab, or composite applied in one sitting?', 'They are different materials with different lifespans. You should know which you are buying.'],
               ['If something fails in a year, who fixes it, under what coverage?', 'A licensed practice carries malpractice coverage and answers to a board.'],
               ['Can I see full cases, before and after in the same light?', 'Afters alone, in better light, prove nothing.'],
-              ['Where exactly is your practice?', 'A real practice has a fixed address you can walk into. Pop-ups and hotel-room appointments are the biggest red flag there is.'],
+              ['Where exactly is your practice?', 'A real practice is in a fixed city you can visit. Pop-ups and hotel-room appointments are the biggest red flag there is.'],
             ].map(([q, note], i) => (
               <li key={q} className="qs-item">
                 <span className="qs-n">{String(i + 1).padStart(2, '0')}</span>

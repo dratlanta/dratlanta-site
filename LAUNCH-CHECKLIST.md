@@ -2,7 +2,7 @@
 
 ## Client confirmations (blockers)
 - [ ] **MINT affiliation**: NPI 1104554955 points to MINT Midtown (1010 W Peachtree St NW, Ste C-2). Still active? Determines NPI update + GBP address + directory strategy.
-- [ ] **Final NAP**: exact public name, address format ("at BRUSH Dentistry"?), phone. Then update footer, contact info, and Dentist schema in `web/app/layout.tsx`.
+- [ ] **Final NAP**: exact public name, address format ("at the Lawrenceville practice"?), phone. Then update footer, contact info, and Dentist schema in `web/app/layout.tsx`.
 - [ ] **Testimonials**: 6 on old site are unattributed — verify real/consented before adding back (currently omitted from rebuild).
 - [ ] **Claims**: "500+ smiles", "patients from 10+ states", "98% approval" — dropped from rebuild; restore only what client can substantiate.
 - [ ] **Photo releases**: signed, use-specific releases per gallery case (website + social named separately).
@@ -68,10 +68,10 @@
 
 ## SEO pass (2026-10-08) — see research/07-seo-research.md
 **Blocking**
-- [ ] **Identity/NAP conflict:** directories list Dr. Ennuson at MINT Midtown with (404) 903-2006; CareCredit lists that number for BRUSH. Decide the one true name/address/phone and fix every listing before building citations.
-- [ ] **Address suite:** site now says "1475 Buford Dr, Suite 204" (from brushdentistry.org). Confirm, or revert in `web/lib/site.ts`.
-- [ ] **Google Business Profile name** must follow Google's practitioner rule ("BRUSH Dentistry: Dr. Eric Ennuson" or his name alone), not the brand name, unless the brand is on the signage.
-- [ ] **BRUSH's own site** has a "#1 Veneers in Lawrenceville, GA" page competing with `/veneers-lawrenceville-ga/`. Agree targeting with them and get Dr. Ennuson listed and linked there.
+- [ ] **Identity/NAP conflict:** directories list Dr. Ennuson at MINT Midtown with (404) 903-2006; CareCredit lists that number for the host practice. Decide the one true name/address/phone and fix every listing before building citations.
+- [ ] **Public location:** the site now shows Lawrenceville, Georgia only. Confirm that city-only display is what the owner wants.
+- [ ] **Google Business Profile name** must follow Google's practitioner rule ("the Lawrenceville practice: Dr. Eric Ennuson" or his name alone), not the brand name, unless the brand is on the signage.
+- [ ] **The host practice's own site** has a "#1 Veneers in Lawrenceville, GA" page competing with `/veneers-lawrenceville-ga/`. Agree targeting with them and get Dr. Ennuson listed and linked there.
 - [ ] **Attorney review:** Georgia Rule 150-10-.01(6)(c) location claims vs. the "Dr. Atlanta" / "metro Atlanta" positioning; fee rule 150-10-.01(3); Reg Z wording on the payment example.
 **Fill in `web/lib/site.ts` / `lib/schema.ts`**
 - [ ] Opening hours → `openingHoursSpecification`. License number → Person credential `identifier`. Google Maps pin → replace the OpenStreetMap geocode and `hasMap`.

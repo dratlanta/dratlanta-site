@@ -10,7 +10,7 @@ import { SIGNATURE, formatUsd } from '@/lib/packages';
 
 const META = {
   title: 'Veneers in Lawrenceville, GA & Gwinnett County | Dr. Atlanta',
-  description: `Porcelain veneers in Lawrenceville, GA, by Dr. Atlanta at 1475 Buford Dr. Serving Buford, Suwanee, Duluth, and Gwinnett. Signature Full Arch starting at ${formatUsd(SIGNATURE.startingAt)}.`,
+  description: `Porcelain veneers in Lawrenceville, GA, by Dr. Atlanta. Serving Buford, Suwanee, Duluth, and Gwinnett. Signature Full Arch starting at ${formatUsd(SIGNATURE.startingAt)}.`,
   path: '/veneers-lawrenceville-ga/',
   image: '/og/lawrenceville.jpg',
 };
@@ -19,8 +19,8 @@ export const metadata = pageMeta(META);
 const towns = ['Lawrenceville', 'Buford', 'Suwanee', 'Duluth', 'Dacula', 'Sugar Hill', 'Snellville', 'Grayson', 'Norcross', 'Braselton', 'Johns Creek'];
 
 const QA: QaItem[] = [
-  { q: 'Where can I get porcelain veneers in Lawrenceville, GA?', text: 'Dr. Atlanta places porcelain veneers at our Lawrenceville office, 1475 Buford Dr, Suite 204, Lawrenceville, GA 30043. Consultations are by appointment, including evenings and weekends.',
-    a: <>Dr. Atlanta places porcelain veneers at our Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. Consultations are by appointment, including evening and weekend times. <Link className="link" href="/contact/">Directions</Link>.</> },
+  { q: 'Where can I get porcelain veneers in Lawrenceville, GA?', text: 'Dr. Atlanta places porcelain veneers in Lawrenceville, Georgia. Consultations are by appointment, including evenings and weekends.',
+    a: <>Dr. Atlanta places porcelain veneers in Lawrenceville, Georgia. Consultations are by appointment, including evening and weekend times. <Link className="link" href="/contact/">Contact</Link>.</> },
   { q: 'How much do veneers cost in Lawrenceville?', text: `Signature Full Arch starts at ${formatUsd(SIGNATURE.startingAt)}, ${SIGNATURE.monthlyLine}. Pending an in-office exam.`,
     a: <>Signature Full Arch starts at {formatUsd(SIGNATURE.startingAt)}, {SIGNATURE.monthlyLine}, published on the <Link className="link" href="/pricing/">pricing page</Link>. Figures are pending an in-office exam.</> },
   { q: 'Do patients come from Atlanta?', text: 'Yes. Patients come from across metro Atlanta. The consultation, photographs, and plan happen in one visit, and later visits can be scheduled to keep trips to a minimum.',
@@ -35,7 +35,7 @@ export default function VeneersLawrenceville() {
       <JsonLd data={pageGraph({
         path: META.path, name: META.title, description: META.description,
         extra: [
-          service(META.path, 'Porcelain veneers in Lawrenceville, GA', 'Porcelain veneers, smile makeovers, and veneer correction at 1475 Buford Dr, Lawrenceville, for patients across Gwinnett County and metro Atlanta.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}, up to ten porcelain veneers` }),
+          service(META.path, 'Porcelain veneers in Lawrenceville, GA', 'Porcelain veneers, smile makeovers, and veneer correction in Lawrenceville, Georgia, for patients across Gwinnett County and metro Atlanta.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}, up to ten porcelain veneers` }),
           faq(QA.map((x) => [x.q, x.text])),
         ],
       })} />
@@ -51,13 +51,13 @@ export default function VeneersLawrenceville() {
           </div>
           <div className="c-1-7 fade-in">
             <p className="lede">
-              Dr. Atlanta designs and places porcelain veneers at our Lawrenceville office on Buford Drive. The practice is
-              in the middle of Gwinnett County, a short drive from Buford, Suwanee, Duluth, and Dacula, and patients come from across
+              Dr. Atlanta designs and places porcelain veneers in Lawrenceville, Georgia. The practice is
+              in Gwinnett County, a short drive from Buford, Suwanee, Duluth, and Dacula, and patients come from across
               metro Atlanta. Signature Full Arch starts at {formatUsd(SIGNATURE.startingAt)}, {SIGNATURE.monthlyLine}.
             </p>
             <div className="btn-row" style={{ marginTop: 28 }}>
               <Link className="btn solid" href="/consultation/">Get a 24-hour quote</Link>
-              <a className="btn" href={SITE.mapsUrl} target="_blank" rel="noopener">Get directions</a>
+              <Link className="btn" href="/contact/">Contact</Link>
             </div>
           </div>
         </div>
@@ -65,14 +65,14 @@ export default function VeneersLawrenceville() {
 
       <section className="wrap grid" style={{ paddingBottom: 'var(--rhythm)' }}>
         <div className="c-1-6">
-          <Photo src="/photos/brush-sign.webp" alt="Our doctor at the Lawrenceville office, 1475 Buford Dr, Lawrenceville, GA" width={1024} height={1535} ratio="4 / 5" position="50% 35%" />
+          <Photo src="/photos/reception.webp" alt="The reception area in Lawrenceville, Georgia" width={1024} height={1535} ratio="4 / 5" position="50% 35%" />
         </div>
         <div className="c-7-13" style={{ alignSelf: 'center' }}>
           <h2 style={{ marginBottom: 'clamp(24px, 3vw, 36px)' }}>The practice.</h2>
           <dl className="facts">
             <div>
-              <dt>Address</dt>
-              <dd><address style={{ fontStyle: 'normal' }}>{SITE.name}<br />Lawrenceville office<br />{SITE.street}<br />{SITE.city}, {SITE.region} {SITE.postal}</address></dd>
+              <dt>Location</dt>
+              <dd><address style={{ fontStyle: 'normal' }}>{SITE.name}<br />Lawrenceville, Georgia</address></dd>
             </div>
             <div><dt>Get started</dt><dd><a className="link" href="/consultation/#book">Get a 24-hour quote</a></dd></div>
             <div><dt>Hours</dt><dd>Consultations by appointment, including evenings and weekends.</dd></div>
@@ -118,7 +118,7 @@ export default function VeneersLawrenceville() {
           </div>
           <div className="c-6-13">
             <p className="lede">
-              The practice sits on Buford Drive (GA-20) in Lawrenceville. Patients come from the towns around it and from across metro
+              The practice is in Lawrenceville, Georgia. Patients come from the towns around it and from across metro
               Atlanta.
             </p>
             <ul className="areas areas-light">

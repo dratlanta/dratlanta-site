@@ -56,7 +56,7 @@ export default function Privacy() {
         <p>We may update this policy and will revise the date above when we do.</p>
 
         <h2>Contact</h2>
-        <p>{SITE.name}<br />Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+        <p>{SITE.name}<br />Lawrenceville, Georgia<br /><a className="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         <p>See also our <Link className="link" href="/terms-of-service/">Terms of Service</Link>.</p>
       </section>
     </>

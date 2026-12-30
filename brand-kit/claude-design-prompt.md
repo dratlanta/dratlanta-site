@@ -21,7 +21,7 @@ Build a complete brand kit for **Dr. Atlanta Cosmetic Dentistry**, the practice 
 - **No superlatives or comparatives** anywhere — not "best", "#1", "top", "premier", "elite", "painless", "specialist" (Georgia Board of Dentistry advertising rule 150-10-.01(6)). Safe phrasing: "smile design for metro Atlanta", "designed for your face, not from a template", "a licensed dentist, not a veneer tech".
 - **Never** use "melanin-rich" or lead with skin tone. The shade story is "matched to you, not a chart" and "white is not one color".
 - Price language: "Full-arch smile design, the former full-arch price — published, confirmed in writing before treatment." Any monthly figure must sit with its terms: "36 payments at 0% APR, $0 down, on the the former full-arch price full arch. Representative example; subject to credit approval. Financing through Cherry, Sunbit, and HFD."
-- Location: say "metro Atlanta" up front; the street address (at BRUSH Dentistry, 1475 Buford Dr, Suite 204, Lawrenceville, GA 30043) belongs only in footers, cards and contact blocks. Phone (404) 383-4574. Evening and weekend consultations.
+- Location: say "metro Atlanta" up front; the street address (at the Lawrenceville practice, Lawrenceville, Georgia, Lawrenceville, GA ) belongs only in footers, cards and contact blocks. Phone (404) 383-4574. Evening and weekend consultations.
 
 ## Deliverables
 

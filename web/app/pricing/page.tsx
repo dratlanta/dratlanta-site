@@ -8,6 +8,7 @@ import PageNote from '@/components/PageNote';
 import { pageMeta } from '@/lib/site';
 import { pageGraph, service, faq } from '@/lib/schema';
 import { FULL_MOUTH, INCLUSIONS, PACKAGES, SIGNATURE, STARTING_NOTE, formatUsd } from '@/lib/packages';
+import PrequalLink from '@/components/PrequalLink';
 
 const META = {
   title: 'Porcelain Veneer Packages in Metro Atlanta | Dr. Atlanta',
@@ -24,10 +25,10 @@ const QA: QaItem[] = [
     a: 'Publishing the starting figure lets you decide whether porcelain veneers fit your life from your couch, at midnight, without talking to anyone. The in-office exam confirms the plan and the written number before anything begins.' },
   { q: 'Will my quote change after the consultation?', text: 'The published figures are starting-at amounts. If your case needs other work first, it is identified at the exam, priced separately in writing, and explained before anything starts.',
     a: 'The published figures are starting-at amounts, pending an in-office exam. If your case needs other work first, such as gum therapy or a filling, it is identified at the exam, priced separately in writing, and explained before anything starts.' },
-  { q: 'Can I pay monthly?', text: `Yes. A monthly payment option is available. Signature Full Arch is ${SIGNATURE.monthlyLine}. Full-Mouth Signature is ${FULL_MOUTH.monthlyLine}.`,
-    a: `Yes. A monthly payment option is available, subject to approval. Signature Full Arch is ${SIGNATURE.monthlyLine}. Full-Mouth Signature is ${FULL_MOUTH.monthlyLine}. Ask about the monthly payment option when you request a photo estimate.` },
-  { q: 'What is included?', text: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, bite adjustments, a complimentary custom night guard, and a complimentary cleaning as part of getting started, pending exam.',
-    a: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, bite adjustments, a complimentary custom night guard, and a complimentary cleaning as part of getting started, pending exam.' },
+  { q: 'Can I pay monthly?', text: `Yes. A monthly payment option is available. Signature Full Arch is ${SIGNATURE.monthlyLine}. Full-Mouth Signature is ${FULL_MOUTH.monthlyLine}. You can see if you pre-qualify with no credit pull to check.`,
+    a: <>Yes. A monthly payment option is available, subject to approval. Signature Full Arch is {SIGNATURE.monthlyLine}. Full-Mouth Signature is {FULL_MOUTH.monthlyLine}. Checking won&apos;t affect your credit. <PrequalLink className="link" /></> },
+  { q: 'What is included?', text: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, and bite adjustments. The complimentary exam is the only free item advertised.',
+    a: 'Each Signature plan includes a complimentary in-office exam and smile consultation, digital smile design and planning, temporaries, porcelain veneer placement, and bite adjustments. The complimentary exam is the only free item advertised.' },
   { q: 'Does insurance cover veneers?', text: 'Dental insurance generally does not cover cosmetic veneers. Where part of a case is restorative, such as replacing failed work, we help you document it for any benefits you have.',
     a: 'Dental insurance generally does not cover cosmetic veneers. Where part of a case is restorative, correction work especially, we help you document it for any benefits you have.' },
   { q: 'Are cheaper veneers worth it?', text: 'Price differences usually come from material, lab work, and time spent on planning. Composite costs less and lasts fewer years. Very low prices can also mean no exam, no X-rays, or an unlicensed provider.',
@@ -40,8 +41,8 @@ export default function Pricing() {
       <JsonLd data={pageGraph({
         path: META.path, name: META.title, description: META.description,
         extra: [
-          service(META.path, 'Signature Full Arch porcelain veneers', 'Up to ten lab-fabricated porcelain veneers on one arch, with exam, digital smile design, temporaries, placement, bite adjustments, a custom night guard, and a cleaning to get started.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
-          service(`${META.path}full-mouth`, 'Full-Mouth Signature porcelain veneers', 'Porcelain veneers on the upper and lower arches, with exam, digital smile design, temporaries, placement, bite adjustments, a custom night guard, and a cleaning to get started.', { price: String(FULL_MOUTH.startingAt), description: `Full-Mouth Signature, starting at ${formatUsd(FULL_MOUTH.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
+          service(META.path, 'Signature Full Arch porcelain veneers', 'Up to ten lab-fabricated porcelain veneers on one arch, with a complimentary in-office exam and smile consultation, digital smile design, temporaries, placement, and bite adjustments.', { price: String(SIGNATURE.startingAt), description: `Signature Full Arch, starting at ${formatUsd(SIGNATURE.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
+          service(`${META.path}full-mouth`, 'Full-Mouth Signature porcelain veneers', 'Porcelain veneers on the upper and lower arches, with a complimentary in-office exam and smile consultation, digital smile design, temporaries, placement, and bite adjustments.', { price: String(FULL_MOUTH.startingAt), description: `Full-Mouth Signature, starting at ${formatUsd(FULL_MOUTH.startingAt)}. Additional charges may be incurred for related services which may be required in individual cases.` }),
           faq(QA.map((x) => [x.q, x.text])),
         ],
       })} />
@@ -59,6 +60,8 @@ export default function Pricing() {
               Full-Mouth Signature starts at {formatUsd(FULL_MOUTH.startingAt)}. Every figure is starting at, pending an in-office exam,
               and confirmed in writing before treatment begins.
             </p>
+            <p style={{ marginTop: 18 }}><PrequalLink className="btn" /></p>
+            <p className="small" style={{ marginTop: 10 }}>Monthly payment option. Checking won&apos;t affect your credit. No credit pull to check.</p>
           </div>
         </div>
       </section>
@@ -79,13 +82,13 @@ export default function Pricing() {
               <li key={pkg.id} className="dec-card">
                 <span className="dec-n">{String(i + 1).padStart(2, '0')}</span>
                 <h3>{pkg.name}</h3>
-                <p>{pkg.summary}. As low as about {formatUsd(pkg.monthly)}/month with an approved monthly payment option. Starting at {formatUsd(pkg.startingAt)}, pending an in-office exam.</p>
+                <p>{pkg.summary}. As low as about {formatUsd(pkg.monthly)}/month with an approved monthly payment option. Starting at {formatUsd(pkg.startingAt)}, pending an in-office exam. <PrequalLink className="link" /></p>
               </li>
             ))}
             <li className="dec-card">
               <span className="dec-n">03</span>
               <h3>What getting started includes</h3>
-              <p>Exam and smile consultation, digital planning, temporaries, placement, bite adjustments, a custom night guard, and a cleaning as part of getting started, pending exam.</p>
+              <p>Complimentary in-office exam and smile consultation, digital planning, temporaries, placement, and bite adjustments. The exam is the only complimentary item.</p>
             </li>
           </ol>
         </div>
@@ -155,7 +158,7 @@ export default function Pricing() {
             <li className="dec-card">
               <span className="dec-n">02</span>
               <h3>Monthly payment option</h3>
-              <p>An approved monthly payment option can make a Signature plan easier to start. Signature Full Arch is {SIGNATURE.monthlyLine}. Full-Mouth Signature is {FULL_MOUTH.monthlyLine}.</p>
+              <p>An approved monthly payment option can make a Signature plan easier to start. Signature Full Arch is {SIGNATURE.monthlyLine}. Full-Mouth Signature is {FULL_MOUTH.monthlyLine}. <PrequalLink className="link" /> Checking won&apos;t affect your credit.</p>
             </li>
             <li className="dec-card">
               <span className="dec-n">03</span>
@@ -178,6 +181,7 @@ export default function Pricing() {
           <Qa items={QA} />
           <div className="btn-row" style={{ marginTop: 36 }}>
             <Link className="btn solid" href="/consultation/">Get your written number</Link>
+            <PrequalLink />
             <Link className="btn" href="/veneers/">How porcelain veneers work</Link>
           </div>
         </div>

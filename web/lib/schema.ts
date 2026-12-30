@@ -5,23 +5,19 @@ const ID = {
   site: `${SITE.url}/#website`,
   dentist: `${SITE.url}/#dentist`,
   person: `${SITE.url}/about/#person`,
-  brush: `${SITE.url}/#host-practice`,
 };
 
 const address = {
   '@type': 'PostalAddress',
-  streetAddress: SITE.street,
   addressLocality: SITE.city,
   addressRegion: SITE.region,
-  postalCode: SITE.postal,
   addressCountry: 'US',
 };
 
 /**
- * Site-wide graph: the website, the practice entity (Dentist is the most specific LocalBusiness subtype),
- * the dentist as a person, and the host practice the address belongs to.
- * Deliberately absent: Review/AggregateRating (self-serving markup is ineligible and a policy risk),
- * opening hours (not confirmed), and a license number (not confirmed). See LAUNCH-CHECKLIST.
+ * Site-wide graph: the website, the practice entity, and the dentist as a person.
+ * Address is city and state only. Deliberately absent: Review/AggregateRating,
+ * opening hours, a license number, a street address, and a map pin.
  */
 export const siteGraph = {
   '@context': 'https://schema.org',
@@ -35,20 +31,17 @@ export const siteGraph = {
       description: 'Porcelain veneers, smile makeovers, and veneer correction by Dr. Atlanta, serving metro Atlanta from Lawrenceville, Georgia.',
       url: `${SITE.url}/`,
       logo: `${SITE.url}/og/icon-512.png`,
-      image: [`${SITE.url}/og/default.jpg`, `${SITE.url}/photos/ennuson-hallway.webp`, `${SITE.url}/photos/brush-sign.webp`],
+      image: [`${SITE.url}/og/default.jpg`, `${SITE.url}/photos/ennuson-hallway.webp`, `${SITE.url}/photos/reception.webp`],
       email: SITE.email,
       priceRange: `${formatUsd(SIGNATURE.startingAt)} Signature Full Arch, starting at`,
       isAcceptingNewPatients: true,
       medicalSpecialty: 'https://schema.org/Dentistry',
       address,
-      geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
-      hasMap: SITE.mapsUrl,
       areaServed: [
         { '@type': 'AdministrativeArea', name: 'Metro Atlanta' },
         { '@type': 'AdministrativeArea', name: 'Gwinnett County, GA' },
         ...['Lawrenceville', 'Buford', 'Suwanee', 'Duluth', 'Dacula', 'Sugar Hill', 'Snellville', 'Atlanta'].map((name) => ({ '@type': 'City', name: `${name}, GA` })),
       ],
-      containedInPlace: { '@id': ID.brush },
       employee: { '@id': ID.person },
       availableService: ['Porcelain veneers', 'Smile makeover', 'Veneer correction and replacement'].map((name) => ({ '@type': 'MedicalProcedure', name })),
       sameAs: [SITE.instagram],
@@ -69,10 +62,8 @@ export const siteGraph = {
       },
       knowsAbout: ['Porcelain veneers', 'Smile design', 'Veneer shade selection', 'Veneer correction'],
       worksFor: { '@id': ID.dentist },
-      affiliation: { '@id': ID.brush },
       sameAs: [SITE.instagram],
     },
-    { '@type': 'Dentist', '@id': ID.brush, name: SITE.practice, url: SITE.practiceUrl, address },
   ],
 };
 

@@ -17,10 +17,10 @@ Canonical host: https://www.dratlanta.org. Platform: **Landingsite.ai** (Tailwin
 Note: the former full-arch price / 60mo ≈ $150/mo, yet 8–10 veneers "starting around $300/mo" — internally inconsistent.
 
 ## Liabilities to fix in rebuild
-- Fake address on /contact: "123 Peachtree Street NE, Atlanta, GA 30303". Real: BRUSH Dentistry, 1475 Buford Dr, Lawrenceville GA 30043 — never mentioned.
+- Fake address on /contact: "123 Peachtree Street NE, Atlanta, GA 30303". Real: the Lawrenceville practice, Lawrenceville, Georgia, Lawrenceville GA  — never mentioned.
 - Two homepage images tagged iStock (ids 2203641252, 2188393353) under a repeated "No stock photos. No edits." claim.
 - 3–4 dead footer social icons (`href="#"`); only real social = instagram.com/dr.atlanta; Discord on /mentorship: discord.gg/DGVchz3R7.
-- No DDS credential, no USC Herman Ostrow, no BRUSH Dentistry, no license info anywhere.
+- No DDS credential, no USC Herman Ostrow, no the Lawrenceville practice, no license info anywhere.
 - Unverifiable claims: "500+ smiles transformed", "5-star rated", "Patients from 10+ states", "98% approval rate".
 - Gallery photos partly iPhone camera-roll exports → inconsistent lighting/angles (7 pairs: CharlotteC, SarahR, DanaB, DovG + 3 unnamed).
 - Testimonials page video "Coming Soon"; no video anywhere.

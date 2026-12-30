@@ -3,12 +3,13 @@ import Photo from '@/components/Photo';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import PageNote from '@/components/PageNote';
-import { SITE, pageMeta } from '@/lib/site';
+import { pageMeta } from '@/lib/site';
 import { pageGraph } from '@/lib/schema';
+import PrequalLink from '@/components/PrequalLink';
 
 const META = {
   title: 'Get a Photo Estimate in Metro Atlanta | Dr. Atlanta',
-  description: 'Upload your photos for a preliminary quote within 24 hours, or request a consultation with Dr. Atlanta. We work with patients who can visit our Lawrenceville office. Final pricing requires an in-person exam.',
+  description: 'Upload your photos for a preliminary quote within 24 hours, or request a consultation with Dr. Atlanta. We work with patients who can visit in Lawrenceville, Georgia. Final pricing requires an in-person exam.',
   path: '/consultation/',
 };
 export const metadata = pageMeta(META);
@@ -28,8 +29,10 @@ export default function Consultation() {
           </div>
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
-              Submit your goals and clear photos. Dr. Atlanta will personally review your completed intake and email a preliminary quote within 24 hours. We work with patients who can visit our Lawrenceville office. The form will ask for your ZIP code, start timing, and budget or monthly payment preference.
+              Submit your goals and clear photos. Dr. Atlanta will personally review your completed intake and email a preliminary quote within 24 hours. We work with patients who can visit in Lawrenceville, Georgia. The form will ask for your ZIP code, start timing, and budget or monthly payment preference.
             </p>
+            <p style={{ marginTop: 18 }}><PrequalLink className="btn" /></p>
+            <p className="small" style={{ marginTop: 10 }}>Monthly payment option. Checking won&apos;t affect your credit. No credit pull to check.</p>
           </div>
         </div>
       </section>
@@ -60,7 +63,7 @@ export default function Consultation() {
             </li>
             <li className="step">
               <h3>Confirm in person</h3>
-              <p>Before treatment, an in-person exam at our Lawrenceville office and necessary X-rays confirm the recommendations and final price. We will explain any changes so you can decide how to proceed.</p>
+              <p>Before treatment, an in-person exam in Lawrenceville, Georgia, and necessary X-rays confirm the recommendations and final price. We will explain any changes so you can decide how to proceed.</p>
             </li>
           </ol>
           </div>
@@ -71,7 +74,7 @@ export default function Consultation() {
         <div className="wrap">
           <div className="grid" style={{ marginBottom: 'clamp(28px, 4vw, 44px)' }}>
             <div className="c-1-6"><h2>When you visit.</h2></div>
-            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed practice in metro Atlanta you can walk into. <Link className="link" href="/contact/">Directions and contact</Link>.</p></div>
+            <div className="c-7-13" style={{ alignSelf: 'end' }}><p className="lede">Lawrenceville, Georgia. A fixed practice in metro Atlanta you can visit. <Link className="link" href="/contact/">Contact</Link>.</p></div>
           </div>
           <div className="gal3">
             <figure><Photo src="/photos/reception.webp" alt="The reception desk" width={1024} height={1535} ratio="4 / 5" sizes="(max-width: 960px) 100vw, 33vw" /><figcaption>Reception</figcaption></figure>

@@ -30,7 +30,7 @@ export default function About() {
           <div className="c-8-13 fade-in" style={{ alignSelf: 'end' }}>
             <p className="lede">
               Our doctor is a dentist trained at the USC Herman Ostrow School of Dentistry and licensed by the Georgia Board of
-              Dentistry. Patients from across metro Atlanta are seen at our Lawrenceville office, and the work is focused on
+              Dentistry. Patients from across metro Atlanta are seen in Lawrenceville, Georgia, and the work is focused on
               one thing: porcelain veneers and smile makeovers built on photography, facial analysis, and modern porcelain.
             </p>
           </div>
@@ -61,7 +61,7 @@ export default function About() {
               <div><dt>Degree</dt><dd>Doctor of Dental Surgery, USC Herman Ostrow School of Dentistry</dd></div>
               <div><dt>License</dt><dd>Georgia Board of Dentistry. <a className="link" href={SITE.licenseLookup} target="_blank" rel="noopener">Verify any Georgia dentist&rsquo;s license</a> at the board&rsquo;s public lookup, including this one.</dd></div>
               <div><dt>Focus</dt><dd><Link className="link" href="/veneers/">Porcelain veneers</Link>, smile makeovers, and <Link className="link" href="/fix-botched-veneers/">correction of veneer work done elsewhere</Link>.</dd></div>
-              <div><dt>Office</dt><dd>Lawrenceville office, {SITE.street}, {SITE.city}, {SITE.region} {SITE.postal}. A fixed address you can walk into. <Link className="link" href="/contact/">Directions</Link></dd></div>
+              <div><dt>Location</dt><dd>Lawrenceville, Georgia. A fixed practice you can visit. <Link className="link" href="/contact/">Contact</Link></dd></div>
               <div><dt>Get started</dt><dd><a className="link" href="/consultation/#book">Get a 24-hour quote</a></dd></div>
             </dl>
           </div>

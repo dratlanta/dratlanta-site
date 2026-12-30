@@ -64,7 +64,7 @@ export default function Home() {
       <section className="band">
         <div className="wrap grid">
           <div className="c-1-4">
-            <Photo src="/photos/brush-sign.webp" alt="Our doctor in front of the practice sign" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
+            <Photo src="/photos/reception.webp" alt="The Lawrenceville, Georgia reception" width={1024} height={1535} sizes="(max-width: 960px) 100vw, 33vw" />
           </div>
           <div className="c-5-13">
             <h2>Licensed. Trained. Findable.</h2>
